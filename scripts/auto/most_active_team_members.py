@@ -399,6 +399,10 @@ REPO_ROOT = SCRIPT_DIR.parent.parent  # scripts/auto -> scripts -> Repo-Root
 # Leaderboard (data/, status/) vermischt wird.
 TEAM_ID = os.environ.get("TEAM_ID", "darkonteams").strip().lower()
 TEAM_DIR_NAME = os.environ.get("TEAM_DIR_NAME", f"team_{TEAM_ID}")
+# Wiederaufnahme: Wer in den letzten X Stunden schon gezaehlt wurde, wird
+# uebersprungen. Bricht ein Lauf ab, geht der naechste dort weiter, wo der
+# letzte aufgehoert hat - so kommt nach und nach JEDES Mitglied dran.
+TEAM_FRESH_HOURS = float(os.environ.get("TEAM_FRESH_HOURS", "5"))
 
 DATA_DIR = REPO_ROOT / "data" / TEAM_DIR_NAME / PERF_TYPE
 KNOWN_PLAYERS_FILE = DATA_DIR / "known_players.json"
@@ -1839,6 +1843,7 @@ def main() -> None:
         loop_start = time.time()
         seen_members = set()      # alle bisher gefundenen Mitglieder
         scanned = 0
+        skipped_fresh = 0
         list_complete = True
 
         # Sobald Mitglieder gefunden werden, wird SOFORT mit dem Zaehlen
@@ -1865,8 +1870,15 @@ def main() -> None:
                           f"Rest folgt im naechsten Lauf.")
                     break
                 scanned += 1
+                if name in counts and not is_due(last_checked.get(name, ""),
+                                                 TEAM_FRESH_HOURS * 3600):
+                    skipped_fresh += 1
+                    ago = seconds_since(last_checked.get(name, "")) / 3600
+                    print(f"  [{scanned}] {name} - uebersprungen (vor {ago:.1f}h gezaehlt: "
+                          f"{counts[name]} Partien)")
+                    continue
                 print(f"  [{scanned}] {name} ...")
-                last_checked.pop(name, None)   # Cooldown umgehen: immer neu zaehlen
+                last_checked.pop(name, None)   # Cooldown umgehen: neu zaehlen
                 updated_this_run.discard(name)
                 update_players_live({name}, updated_this_run, counts, last_checked,
                                      source_map, since_ms, leaderboard,
@@ -1875,6 +1887,7 @@ def main() -> None:
                 break
 
         print_stat("Mitglieder im Team (gefunden)", len(seen_members))
+        print_stat(f"Uebersprungen (in den letzten {TEAM_FRESH_HOURS:g}h gezaehlt)", skipped_fresh)
         if seen_members and list_complete:
             # Liste komplett gelesen: wer nicht mehr im Team ist, fliegt raus.
             valid_all = {u for u in seen_members

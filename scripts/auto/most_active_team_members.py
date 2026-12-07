@@ -861,11 +861,12 @@ def get_team_tournament_ids(team_id: str) -> list:
     return found
 
 
-def _members_from_html(team_id: str) -> set:
-    """Notweg: Mitglieder-Seiten des Teams (lichess.org/team/<id>/members?page=N)
-    seitenweise lesen und die Profil-Links einsammeln."""
+def _iter_members_html(team_id: str):
+    """Liest die Mitglieder-Seiten (lichess.org/team/<id>/members?page=N) und
+    liefert pro Seite sofort die NEUEN Namen (Liste) - ohne auf die restlichen
+    Seiten zu warten."""
     import re
-    members = set()
+    seen = set()
     for page in range(1, 201):
         url = f"{BASE_URL}/team/{team_id}/members?page={page}"
         try:
@@ -875,38 +876,34 @@ def _members_from_html(team_id: str) -> set:
             if exc.code == 429:
                 raise RateLimitError("Rate Limit bei Team-Mitgliederseite") from exc
             print(f"  [WARNUNG] Mitglieder-Seite {page} nicht ladbar: {exc}")
-            break
-        found = {m.lower() for m in re.findall(r'href="/@/([A-Za-z0-9_-]{2,30})"', html)}
-        if not found or found <= members:
-            break
-        members |= found
-    return members
+            return
+        except (urllib.error.URLError, OSError) as exc:
+            print(f"  [WARNUNG] Mitglieder-Seite {page} nicht ladbar: {exc}")
+            return
+        names = []
+        for m in re.findall(r'href="/@/([A-Za-z0-9_-]{2,30})"', html):
+            m = m.lower()
+            if m not in seen:
+                seen.add(m)
+                names.append(m)
+        if not names:
+            return
+        print(f"  Seite {page}: {len(names)} Mitglieder gefunden.")
+        yield names
 
 
-def get_team_members(team_id: str) -> set:
-    """Alle aktuellen Mitglieder eines Teams. Reihenfolge:
-      1. Umgebungsvariable TEAM_MEMBERS="name1,name2" (falls gesetzt)
-      2. Mitglieder-Seite https://lichess.org/team/<id>/members (HTML, seitenweise)
-      3. Notweg: API GET /api/team/<id>/users (NDJSON-Stream)
-    """
-    manual = [x.strip().lower() for x in os.environ.get("TEAM_MEMBERS", "").split(",") if x.strip()]
-    if manual:
-        print(f"  Mitglieder aus TEAM_MEMBERS uebernommen: {len(manual)}")
-        return set(manual)
-
-    print(f"  Lade Mitglieder von: {BASE_URL}/team/{team_id}/members")
-    members = _members_from_html(team_id)
-    if members:
-        print(f"  {len(members)} Mitglieder von der Mitglieder-Seite gelesen.")
-        return members
-
+def _iter_members_api(team_id: str, batch_size: int = 10):
+    """Notweg: NDJSON-Stream der API, in kleinen Paketen weitergegeben."""
     url = f"{BASE_URL}/api/team/{team_id}/users"
-    print(f"  Mitglieder-Seite lieferte nichts - versuche API: {url}")
+    batch = []
     try:
         for row in fetch_ndjson(url):
             name = row.get("id") or row.get("username")
             if name:
-                members.add(name.lower())
+                batch.append(name.lower())
+                if len(batch) >= batch_size:
+                    yield batch
+                    batch = []
     except RateLimitError:
         raise
     except urllib.error.HTTPError as exc:
@@ -918,14 +915,39 @@ def get_team_members(team_id: str) -> set:
         print(f"  [FEHLER] API-Abruf fehlgeschlagen: HTTP {exc.code} {exc.reason} {body}")
     except (urllib.error.URLError, OSError, ValueError) as exc:
         print(f"  [FEHLER] API-Abruf fehlgeschlagen: {exc}")
+    if batch:
+        yield batch
 
-    if members:
-        print(f"  {len(members)} Mitglieder ueber die API gefunden.")
-    else:
+
+def iter_team_members(team_id: str):
+    """Liefert Mitglieder in Paketen (Listen), SOFORT sobald sie gefunden sind:
+      1. TEAM_MEMBERS="name1,name2" (Umgebungsvariable, falls gesetzt)
+      2. Mitglieder-Seite https://lichess.org/team/<id>/members (seitenweise)
+      3. Notweg: API GET /api/team/<id>/users
+    """
+    manual = [x.strip().lower() for x in os.environ.get("TEAM_MEMBERS", "").split(",") if x.strip()]
+    if manual:
+        print(f"  Mitglieder aus TEAM_MEMBERS uebernommen: {len(manual)}")
+        yield manual
+        return
+
+    print(f"  Lade Mitglieder von: {BASE_URL}/team/{team_id}/members")
+    got_any = False
+    for names in _iter_members_html(team_id):
+        got_any = True
+        yield names
+    if got_any:
+        return
+
+    print(f"  Mitglieder-Seite lieferte nichts - versuche API: "
+          f"{BASE_URL}/api/team/{team_id}/users")
+    for names in _iter_members_api(team_id):
+        got_any = True
+        yield names
+    if not got_any:
         print(f"  [FEHLER] Weder Seite noch API fanden Mitglieder. Pruefe die Team-ID "
               f"'{team_id}' (muss exakt wie in lichess.org/team/<id> sein) "
               f"oder setze TEAM_MEMBERS=\"name1,name2,...\".")
-    return members
 
 
 def get_tournament_participants(tournament_id: str, kind: str) -> set:
@@ -1814,48 +1836,62 @@ def main() -> None:
     try:
         # --- NUR TEAM-MITGLIEDER (kein Crawl, keine Turniere) --------------
         print_section(f"Team-Mitglieder von '{TEAM_ID}'")
-        members = get_team_members(TEAM_ID)
-        print_stat("Mitglieder im Team (laut Lichess)", len(members))
+        loop_start = time.time()
+        seen_members = set()      # alle bisher gefundenen Mitglieder
+        scanned = 0
+        list_complete = True
 
-        if not members:
-            print("  Keine Mitglieder geladen - Stand bleibt unveraendert, "
-                  "naechster Lauf versucht es erneut.")
-        else:
-            members = check_and_filter_players(members, player_info)
-            print_stat("Davon keine Bots / nicht gebannt", len(members))
-
-            # Pool = genau die aktuellen Mitglieder. Wer das Team verlassen
-            # hat, verschwindet auch aus dem Ranking.
-            left = {u for u in set(counts) | set(pool) if u not in members}
-            for u in left:
-                counts.pop(u, None)
-                last_checked.pop(u, None)
-                source_map.pop(u, None)
-            pool = set(members)
-            if left:
-                print(f"  {len(left)} ehemalige Mitglieder entfernt: "
-                      f"{sorted(left)[:8]}{'...' if len(left) > 8 else ''}")
-            tag_source(source_map, members, "team")
-            for u in members:
-                source_map[u] = "team"
+        # Sobald Mitglieder gefunden werden, wird SOFORT mit dem Zaehlen
+        # begonnen - ohne zu warten, bis die ganze Liste geladen ist.
+        for batch in iter_team_members(TEAM_ID):
+            batch = [n for n in batch if n not in seen_members]
+            if not batch:
+                continue
+            seen_members.update(batch)
+            valid = check_and_filter_players(batch, player_info)
+            batch = [n for n in batch if n in valid]
+            tag_source(source_map, batch, "team")
+            for n in batch:
+                source_map[n] = "team"
+            pool |= set(batch)
             save_json_set(KNOWN_PLAYERS_FILE, pool)
 
-            # Einen nach dem anderen: Spieler nehmen, Blitz-Partien der letzten
-            # 7 Tage zaehlen, ausgeben, dann der naechste.
-            todo = sorted(members)
-            loop_start = time.time()
-            print(f"  Scanne {len(todo)} Mitglieder nacheinander ...")
-            for i, name in enumerate(todo, start=1):
+            # Einen nach dem anderen: Spieler nehmen, Blitz-Partien der
+            # letzten 7 Tage zaehlen, ausgeben, dann der naechste.
+            for name in batch:
                 if (time.time() - loop_start) >= MAX_TOTAL_RUNTIME_SECONDS:
+                    list_complete = False
                     print(f"  Gesamt-Zeitbudget ({MAX_TOTAL_RUNTIME_SECONDS:.0f}s) erreicht - "
                           f"Rest folgt im naechsten Lauf.")
                     break
-                print(f"  [{i}/{len(todo)}] {name} ...")
+                scanned += 1
+                print(f"  [{scanned}] {name} ...")
                 last_checked.pop(name, None)   # Cooldown umgehen: immer neu zaehlen
                 updated_this_run.discard(name)
                 update_players_live({name}, updated_this_run, counts, last_checked,
                                      source_map, since_ms, leaderboard,
                                      overall_stats, player_info)
+            if not list_complete:
+                break
+
+        print_stat("Mitglieder im Team (gefunden)", len(seen_members))
+        if seen_members and list_complete:
+            # Liste komplett gelesen: wer nicht mehr im Team ist, fliegt raus.
+            valid_all = {u for u in seen_members
+                         if not player_info.get(u, {}).get("bot")
+                         and not player_info.get(u, {}).get("banned")}
+            left = {u for u in set(counts) | set(pool) if u not in valid_all}
+            for u in left:
+                counts.pop(u, None)
+                last_checked.pop(u, None)
+                source_map.pop(u, None)
+            pool = set(valid_all)
+            if left:
+                print(f"  {len(left)} ehemalige Mitglieder entfernt: "
+                      f"{sorted(left)[:8]}{'...' if len(left) > 8 else ''}")
+        elif not seen_members:
+            print("  Keine Mitglieder geladen - Stand bleibt unveraendert, "
+                  "naechster Lauf versucht es erneut.")
         save_json_set(KNOWN_PLAYERS_FILE, pool)
 
     except RateLimitError as exc:

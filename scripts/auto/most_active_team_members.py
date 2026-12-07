@@ -861,11 +861,42 @@ def get_team_tournament_ids(team_id: str) -> list:
     return found
 
 
+def _members_from_html(team_id: str) -> set:
+    """Notweg: Mitglieder-Seiten des Teams (lichess.org/team/<id>/members?page=N)
+    seitenweise lesen und die Profil-Links einsammeln."""
+    import re
+    members = set()
+    for page in range(1, 201):
+        url = f"{BASE_URL}/team/{team_id}/members?page={page}"
+        try:
+            with _request(url, {**HEADERS, "Accept": "text/html"}, timeout=30) as resp:
+                html = resp.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429:
+                raise RateLimitError("Rate Limit bei Team-Mitgliederseite") from exc
+            print(f"  [WARNUNG] Mitglieder-Seite {page} nicht ladbar: {exc}")
+            break
+        found = {m.lower() for m in re.findall(r'href="/@/([A-Za-z0-9_-]{2,30})"', html)}
+        if not found or found <= members:
+            break
+        members |= found
+    return members
+
+
 def get_team_members(team_id: str) -> set:
-    """Alle aktuellen Mitglieder eines Teams (GET /api/team/<id>/users,
-    NDJSON-Stream, ein Mitglied pro Zeile)."""
+    """Alle aktuellen Mitglieder eines Teams. Reihenfolge:
+      1. Umgebungsvariable TEAM_MEMBERS="name1,name2" (falls gesetzt)
+      2. API GET /api/team/<id>/users (NDJSON-Stream)
+      3. Notweg ueber die oeffentlichen Mitglieder-Seiten (HTML)
+    """
+    manual = [x.strip().lower() for x in os.environ.get("TEAM_MEMBERS", "").split(",") if x.strip()]
+    if manual:
+        print(f"  Mitglieder aus TEAM_MEMBERS uebernommen: {len(manual)}")
+        return set(manual)
+
     members = set()
     url = f"{BASE_URL}/api/team/{team_id}/users"
+    print(f"  Lade Mitglieder: {url}")
     try:
         for row in fetch_ndjson(url):
             name = row.get("id") or row.get("username")
@@ -873,9 +904,26 @@ def get_team_members(team_id: str) -> set:
                 members.add(name.lower())
     except RateLimitError:
         raise
-    except (urllib.error.URLError, urllib.error.HTTPError, OSError) as exc:
-        print(f"  [FEHLER] Mitglieder von Team '{team_id}' nicht ladbar: {exc}")
-        return set()
+    except urllib.error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read().decode("utf-8", "replace")[:200]
+        except Exception:
+            pass
+        print(f"  [FEHLER] API-Abruf fehlgeschlagen: HTTP {exc.code} {exc.reason} {body}")
+    except (urllib.error.URLError, OSError, ValueError) as exc:
+        print(f"  [FEHLER] API-Abruf fehlgeschlagen: {exc}")
+
+    if not members:
+        print(f"  API lieferte keine Mitglieder - versuche Notweg ueber "
+              f"{BASE_URL}/team/{team_id}/members ...")
+        members = _members_from_html(team_id)
+        if members:
+            print(f"  Notweg erfolgreich: {len(members)} Mitglieder gefunden.")
+        else:
+            print(f"  [FEHLER] Auch der Notweg fand nichts. Pruefe die Team-ID "
+                  f"'{team_id}' (muss exakt wie in lichess.org/team/<id> sein) "
+                  f"oder setze TEAM_MEMBERS=\"name1,name2,...\".")
     return members
 
 

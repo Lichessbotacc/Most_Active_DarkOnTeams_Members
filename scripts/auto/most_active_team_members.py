@@ -276,7 +276,7 @@ REFRESH_WORKERS = int(os.environ.get("REFRESH_WORKERS", "4"))
 MAX_TEAM_TOURNAMENTS = int(os.environ.get("MAX_TEAM_TOURNAMENTS", "200"))
 
 # --- Cooldowns ----------------------------------------------------------
-CHECK_COOLDOWN_HOURS = float(os.environ.get("CHECK_COOLDOWN_HOURS", "18"))
+CHECK_COOLDOWN_HOURS = float(os.environ.get("CHECK_COOLDOWN_HOURS", "0"))
 RECRAWL_COOLDOWN_HOURS = float(os.environ.get("RECRAWL_COOLDOWN_HOURS", "72"))
 
 CHECK_COOLDOWN_SECONDS = CHECK_COOLDOWN_HOURS * 3600
@@ -1688,6 +1688,10 @@ def update_players_live(usernames: set, already_updated: set, counts: dict, last
 # MAIN
 # ---------------------------------------------------------------------------
 def main() -> None:
+    try:
+        sys.stdout.reconfigure(line_buffering=True)
+    except Exception:
+        pass
     run_start = time.time()
 
     if not TOKEN:
@@ -1787,16 +1791,21 @@ def main() -> None:
                 source_map[u] = "team"
             save_json_set(KNOWN_PLAYERS_FILE, pool)
 
-            # In Haeppchen abarbeiten, damit das Zeitbudget eingehalten wird.
+            # Einen nach dem anderen: Spieler nehmen, Blitz-Partien der letzten
+            # 7 Tage zaehlen, ausgeben, dann der naechste.
             todo = sorted(members)
             loop_start = time.time()
-            for i in range(0, len(todo), 10):
+            print(f"  Scanne {len(todo)} Mitglieder nacheinander ...")
+            for i, name in enumerate(todo, start=1):
                 if (time.time() - loop_start) >= MAX_TOTAL_RUNTIME_SECONDS:
                     print(f"  Gesamt-Zeitbudget ({MAX_TOTAL_RUNTIME_SECONDS:.0f}s) erreicht - "
                           f"Rest folgt im naechsten Lauf.")
                     break
-                update_players_live(set(todo[i:i + 10]), updated_this_run, counts,
-                                     last_checked, source_map, since_ms, leaderboard,
+                print(f"  [{i}/{len(todo)}] {name} ...")
+                last_checked.pop(name, None)   # Cooldown umgehen: immer neu zaehlen
+                updated_this_run.discard(name)
+                update_players_live({name}, updated_this_run, counts, last_checked,
+                                     source_map, since_ms, leaderboard,
                                      overall_stats, player_info)
         save_json_set(KNOWN_PLAYERS_FILE, pool)
 

@@ -83,9 +83,7 @@ jobs:
           # Alle 10 Minuten ein Commit + Push pro Modus.
           GIT_PUSH_MIN_INTERVAL_SECONDS: "600"
           TEAM_ID: darkonteams
-          # Team ist klein: Partienzahlen alle 5h neu zaehlen (passt zum 6h-Cron).
-          CHECK_COOLDOWN_HOURS: "5"
-        run: python3 scripts/auto/most_active_team_members.py
+        run: python3 -u scripts/auto/most_active_team_members.py
 
       - name: "Debug [${{ matrix.perf_type }}] – prüfen, was tatsächlich erzeugt wurde"
         run: |

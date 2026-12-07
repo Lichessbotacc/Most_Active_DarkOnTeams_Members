@@ -886,17 +886,22 @@ def _members_from_html(team_id: str) -> set:
 def get_team_members(team_id: str) -> set:
     """Alle aktuellen Mitglieder eines Teams. Reihenfolge:
       1. Umgebungsvariable TEAM_MEMBERS="name1,name2" (falls gesetzt)
-      2. API GET /api/team/<id>/users (NDJSON-Stream)
-      3. Notweg ueber die oeffentlichen Mitglieder-Seiten (HTML)
+      2. Mitglieder-Seite https://lichess.org/team/<id>/members (HTML, seitenweise)
+      3. Notweg: API GET /api/team/<id>/users (NDJSON-Stream)
     """
     manual = [x.strip().lower() for x in os.environ.get("TEAM_MEMBERS", "").split(",") if x.strip()]
     if manual:
         print(f"  Mitglieder aus TEAM_MEMBERS uebernommen: {len(manual)}")
         return set(manual)
 
-    members = set()
+    print(f"  Lade Mitglieder von: {BASE_URL}/team/{team_id}/members")
+    members = _members_from_html(team_id)
+    if members:
+        print(f"  {len(members)} Mitglieder von der Mitglieder-Seite gelesen.")
+        return members
+
     url = f"{BASE_URL}/api/team/{team_id}/users"
-    print(f"  Lade Mitglieder: {url}")
+    print(f"  Mitglieder-Seite lieferte nichts - versuche API: {url}")
     try:
         for row in fetch_ndjson(url):
             name = row.get("id") or row.get("username")
@@ -914,16 +919,12 @@ def get_team_members(team_id: str) -> set:
     except (urllib.error.URLError, OSError, ValueError) as exc:
         print(f"  [FEHLER] API-Abruf fehlgeschlagen: {exc}")
 
-    if not members:
-        print(f"  API lieferte keine Mitglieder - versuche Notweg ueber "
-              f"{BASE_URL}/team/{team_id}/members ...")
-        members = _members_from_html(team_id)
-        if members:
-            print(f"  Notweg erfolgreich: {len(members)} Mitglieder gefunden.")
-        else:
-            print(f"  [FEHLER] Auch der Notweg fand nichts. Pruefe die Team-ID "
-                  f"'{team_id}' (muss exakt wie in lichess.org/team/<id> sein) "
-                  f"oder setze TEAM_MEMBERS=\"name1,name2,...\".")
+    if members:
+        print(f"  {len(members)} Mitglieder ueber die API gefunden.")
+    else:
+        print(f"  [FEHLER] Weder Seite noch API fanden Mitglieder. Pruefe die Team-ID "
+              f"'{team_id}' (muss exakt wie in lichess.org/team/<id> sein) "
+              f"oder setze TEAM_MEMBERS=\"name1,name2,...\".")
     return members
 
 

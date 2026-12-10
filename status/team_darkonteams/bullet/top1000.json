@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:06:54.706278+00:00",
+  "updated_at": "2026-12-10T07:16:57.352658+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -76,14 +76,6 @@
     },
     {
       "rank": 10,
-      "username": "cjc-1295",
-      "games": 467,
-      "rating": 2284,
-      "source": "Team",
-      "profile": "https://lichess.org/@/cjc-1295"
-    },
-    {
-      "rank": 11,
       "username": "master_run",
       "games": 438,
       "rating": 2682,
@@ -91,7 +83,7 @@
       "profile": "https://lichess.org/@/master_run"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "username": "mygames22",
       "games": 428,
       "rating": 2299,
@@ -99,7 +91,7 @@
       "profile": "https://lichess.org/@/mygames22"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "username": "omarkobe",
       "games": 419,
       "rating": 1450,
@@ -107,7 +99,7 @@
       "profile": "https://lichess.org/@/omarkobe"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "username": "benigaming",
       "games": 412,
       "rating": 1595,
@@ -115,12 +107,20 @@
       "profile": "https://lichess.org/@/benigaming"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "username": "ivannn2013",
       "games": 401,
       "rating": 2207,
       "source": "Team",
       "profile": "https://lichess.org/@/ivannn2013"
+    },
+    {
+      "rank": 15,
+      "username": "cjc-1295",
+      "games": 397,
+      "rating": 2284,
+      "source": "Team",
+      "profile": "https://lichess.org/@/cjc-1295"
     },
     {
       "rank": 16,
@@ -316,22 +316,6 @@
     },
     {
       "rank": 40,
-      "username": "pparvtest4",
-      "games": 234,
-      "rating": 2155,
-      "source": "Team",
-      "profile": "https://lichess.org/@/pparvtest4"
-    },
-    {
-      "rank": 41,
-      "username": "sacandflag",
-      "games": 230,
-      "rating": 2125,
-      "source": "Team",
-      "profile": "https://lichess.org/@/sacandflag"
-    },
-    {
-      "rank": 42,
       "username": "sarthak36981729",
       "games": 219,
       "rating": 1802,
@@ -339,7 +323,7 @@
       "profile": "https://lichess.org/@/sarthak36981729"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "username": "oppojoe",
       "games": 216,
       "rating": 2072,
@@ -347,7 +331,7 @@
       "profile": "https://lichess.org/@/oppojoe"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "username": "super_yar06",
       "games": 215,
       "rating": 2200,
@@ -355,7 +339,7 @@
       "profile": "https://lichess.org/@/super_yar06"
     },
     {
-      "rank": 45,
+      "rank": 43,
       "username": "promisedhapiness",
       "games": 211,
       "rating": 1391,
@@ -363,7 +347,7 @@
       "profile": "https://lichess.org/@/promisedhapiness"
     },
     {
-      "rank": 46,
+      "rank": 44,
       "username": "mamat98",
       "games": 205,
       "rating": 1669,
@@ -371,7 +355,7 @@
       "profile": "https://lichess.org/@/mamat98"
     },
     {
-      "rank": 47,
+      "rank": 45,
       "username": "rapidplayz",
       "games": 204,
       "rating": 2026,
@@ -379,7 +363,7 @@
       "profile": "https://lichess.org/@/rapidplayz"
     },
     {
-      "rank": 48,
+      "rank": 46,
       "username": "r2ino",
       "games": 202,
       "rating": 1888,
@@ -387,7 +371,7 @@
       "profile": "https://lichess.org/@/r2ino"
     },
     {
-      "rank": 49,
+      "rank": 47,
       "username": "v0pev",
       "games": 202,
       "rating": 2282,
@@ -395,7 +379,7 @@
       "profile": "https://lichess.org/@/v0pev"
     },
     {
-      "rank": 50,
+      "rank": 48,
       "username": "foorrmullaa",
       "games": 200,
       "rating": 2137,
@@ -403,7 +387,7 @@
       "profile": "https://lichess.org/@/foorrmullaa"
     },
     {
-      "rank": 51,
+      "rank": 49,
       "username": "laleyendag",
       "games": 196,
       "rating": 1770,
@@ -411,7 +395,15 @@
       "profile": "https://lichess.org/@/laleyendag"
     },
     {
-      "rank": 52,
+      "rank": 50,
+      "username": "pparvtest4",
+      "games": 187,
+      "rating": 2155,
+      "source": "Team",
+      "profile": "https://lichess.org/@/pparvtest4"
+    },
+    {
+      "rank": 51,
       "username": "soynuevoaqui",
       "games": 187,
       "rating": 1937,
@@ -419,7 +411,7 @@
       "profile": "https://lichess.org/@/soynuevoaqui"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "username": "diman_ufa",
       "games": 185,
       "rating": 2011,
@@ -427,7 +419,7 @@
       "profile": "https://lichess.org/@/diman_ufa"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "username": "eazizbeknurafshonps",
       "games": 177,
       "rating": 2189,
@@ -435,7 +427,7 @@
       "profile": "https://lichess.org/@/eazizbeknurafshonps"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "username": "player1245763",
       "games": 177,
       "rating": 2106,
@@ -443,7 +435,7 @@
       "profile": "https://lichess.org/@/player1245763"
     },
     {
-      "rank": 56,
+      "rank": 55,
       "username": "schattenjke",
       "games": 177,
       "rating": 1978,
@@ -451,7 +443,7 @@
       "profile": "https://lichess.org/@/schattenjke"
     },
     {
-      "rank": 57,
+      "rank": 56,
       "username": "uclukalem17",
       "games": 177,
       "rating": 1656,
@@ -459,7 +451,7 @@
       "profile": "https://lichess.org/@/uclukalem17"
     },
     {
-      "rank": 58,
+      "rank": 57,
       "username": "capov1973",
       "games": 175,
       "rating": 2502,
@@ -467,12 +459,20 @@
       "profile": "https://lichess.org/@/capov1973"
     },
     {
-      "rank": 59,
+      "rank": 58,
       "username": "speedmatex",
       "games": 175,
       "rating": 2219,
       "source": "Team",
       "profile": "https://lichess.org/@/speedmatex"
+    },
+    {
+      "rank": 59,
+      "username": "sacandflag",
+      "games": 174,
+      "rating": 2125,
+      "source": "Team",
+      "profile": "https://lichess.org/@/sacandflag"
     },
     {
       "rank": 60,
@@ -692,6 +692,14 @@
     },
     {
       "rank": 87,
+      "username": "poirot86",
+      "games": 138,
+      "rating": 1819,
+      "source": "Team",
+      "profile": "https://lichess.org/@/poirot86"
+    },
+    {
+      "rank": 88,
       "username": "borntodestroy",
       "games": 137,
       "rating": 2065,
@@ -699,7 +707,7 @@
       "profile": "https://lichess.org/@/borntodestroy"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "username": "ozgun10",
       "games": 137,
       "rating": 2301,
@@ -707,7 +715,7 @@
       "profile": "https://lichess.org/@/ozgun10"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "username": "saifud_opg",
       "games": 137,
       "rating": 1456,
@@ -715,7 +723,7 @@
       "profile": "https://lichess.org/@/saifud_opg"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "username": "jaymmy",
       "games": 136,
       "rating": 1759,
@@ -723,20 +731,12 @@
       "profile": "https://lichess.org/@/jaymmy"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "username": "blackmind_96",
       "games": 132,
       "rating": 2246,
       "source": "Team",
       "profile": "https://lichess.org/@/blackmind_96"
-    },
-    {
-      "rank": 92,
-      "username": "poirot86",
-      "games": 132,
-      "rating": 1819,
-      "source": "Team",
-      "profile": "https://lichess.org/@/poirot86"
     },
     {
       "rank": 93,
@@ -1020,14 +1020,6 @@
     },
     {
       "rank": 128,
-      "username": "nahhunte2018",
-      "games": 106,
-      "rating": 2200,
-      "source": "Team",
-      "profile": "https://lichess.org/@/nahhunte2018"
-    },
-    {
-      "rank": 129,
       "username": "zooted",
       "games": 106,
       "rating": 2000,
@@ -1035,7 +1027,7 @@
       "profile": "https://lichess.org/@/zooted"
     },
     {
-      "rank": 130,
+      "rank": 129,
       "username": "lambach2018",
       "games": 105,
       "rating": 1430,
@@ -1043,7 +1035,7 @@
       "profile": "https://lichess.org/@/lambach2018"
     },
     {
-      "rank": 131,
+      "rank": 130,
       "username": "stefani06",
       "games": 105,
       "rating": 2485,
@@ -1051,7 +1043,7 @@
       "profile": "https://lichess.org/@/stefani06"
     },
     {
-      "rank": 132,
+      "rank": 131,
       "username": "aurelkolnai",
       "games": 104,
       "rating": 1449,
@@ -1059,7 +1051,7 @@
       "profile": "https://lichess.org/@/aurelkolnai"
     },
     {
-      "rank": 133,
+      "rank": 132,
       "username": "ptkntz",
       "games": 103,
       "rating": 1975,
@@ -1067,7 +1059,7 @@
       "profile": "https://lichess.org/@/ptkntz"
     },
     {
-      "rank": 134,
+      "rank": 133,
       "username": "sergitocuba",
       "games": 103,
       "rating": 2604,
@@ -1075,7 +1067,7 @@
       "profile": "https://lichess.org/@/sergitocuba"
     },
     {
-      "rank": 135,
+      "rank": 134,
       "username": "orrinpea",
       "games": 102,
       "rating": 2024,
@@ -1083,7 +1075,7 @@
       "profile": "https://lichess.org/@/orrinpea"
     },
     {
-      "rank": 136,
+      "rank": 135,
       "username": "alongus",
       "games": 101,
       "rating": 2309,
@@ -1091,7 +1083,7 @@
       "profile": "https://lichess.org/@/alongus"
     },
     {
-      "rank": 137,
+      "rank": 136,
       "username": "bezrukov_lev",
       "games": 101,
       "rating": 1969,
@@ -1099,7 +1091,7 @@
       "profile": "https://lichess.org/@/bezrukov_lev"
     },
     {
-      "rank": 138,
+      "rank": 137,
       "username": "carlsen_kcc",
       "games": 101,
       "rating": 1848,
@@ -1107,7 +1099,7 @@
       "profile": "https://lichess.org/@/carlsen_kcc"
     },
     {
-      "rank": 139,
+      "rank": 138,
       "username": "chochote",
       "games": 101,
       "rating": 2090,
@@ -1115,7 +1107,7 @@
       "profile": "https://lichess.org/@/chochote"
     },
     {
-      "rank": 140,
+      "rank": 139,
       "username": "knopka_2",
       "games": 101,
       "rating": 2474,
@@ -1123,7 +1115,7 @@
       "profile": "https://lichess.org/@/knopka_2"
     },
     {
-      "rank": 141,
+      "rank": 140,
       "username": "sapphire_wolf",
       "games": 101,
       "rating": 1192,
@@ -1131,7 +1123,7 @@
       "profile": "https://lichess.org/@/sapphire_wolf"
     },
     {
-      "rank": 142,
+      "rank": 141,
       "username": "yuta13",
       "games": 101,
       "rating": 1262,
@@ -1139,7 +1131,7 @@
       "profile": "https://lichess.org/@/yuta13"
     },
     {
-      "rank": 143,
+      "rank": 142,
       "username": "benjamintarigan1",
       "games": 100,
       "rating": 924,
@@ -1147,7 +1139,7 @@
       "profile": "https://lichess.org/@/benjamintarigan1"
     },
     {
-      "rank": 144,
+      "rank": 143,
       "username": "drgrift",
       "games": 100,
       "rating": 2178,
@@ -1155,7 +1147,7 @@
       "profile": "https://lichess.org/@/drgrift"
     },
     {
-      "rank": 145,
+      "rank": 144,
       "username": "brazilianpenguim",
       "games": 99,
       "rating": 2112,
@@ -1163,7 +1155,7 @@
       "profile": "https://lichess.org/@/brazilianpenguim"
     },
     {
-      "rank": 146,
+      "rank": 145,
       "username": "danilocl",
       "games": 97,
       "rating": 2099,
@@ -1171,7 +1163,7 @@
       "profile": "https://lichess.org/@/danilocl"
     },
     {
-      "rank": 147,
+      "rank": 146,
       "username": "dignity-please20",
       "games": 96,
       "rating": 2294,
@@ -1179,7 +1171,7 @@
       "profile": "https://lichess.org/@/dignity-please20"
     },
     {
-      "rank": 148,
+      "rank": 147,
       "username": "adp_chessoholic",
       "games": 95,
       "rating": 1987,
@@ -1187,7 +1179,7 @@
       "profile": "https://lichess.org/@/adp_chessoholic"
     },
     {
-      "rank": 149,
+      "rank": 148,
       "username": "asaad2500",
       "games": 95,
       "rating": 1420,
@@ -1195,7 +1187,7 @@
       "profile": "https://lichess.org/@/asaad2500"
     },
     {
-      "rank": 150,
+      "rank": 149,
       "username": "fromfml366",
       "games": 95,
       "rating": 2736,
@@ -1203,7 +1195,7 @@
       "profile": "https://lichess.org/@/fromfml366"
     },
     {
-      "rank": 151,
+      "rank": 150,
       "username": "usausa7",
       "games": 95,
       "rating": 1608,
@@ -1211,7 +1203,7 @@
       "profile": "https://lichess.org/@/usausa7"
     },
     {
-      "rank": 152,
+      "rank": 151,
       "username": "wfletcher",
       "games": 95,
       "rating": 1731,
@@ -1219,7 +1211,7 @@
       "profile": "https://lichess.org/@/wfletcher"
     },
     {
-      "rank": 153,
+      "rank": 152,
       "username": "king_of_zerk",
       "games": 94,
       "rating": 2389,
@@ -1227,7 +1219,7 @@
       "profile": "https://lichess.org/@/king_of_zerk"
     },
     {
-      "rank": 154,
+      "rank": 153,
       "username": "menkodvirginproducer",
       "games": 94,
       "rating": 2168,
@@ -1235,12 +1227,20 @@
       "profile": "https://lichess.org/@/menkodvirginproducer"
     },
     {
-      "rank": 155,
+      "rank": 154,
       "username": "lichinut",
       "games": 93,
       "rating": 2035,
       "source": "Team",
       "profile": "https://lichess.org/@/lichinut"
+    },
+    {
+      "rank": 155,
+      "username": "nahhunte2018",
+      "games": 93,
+      "rating": 2200,
+      "source": "Team",
+      "profile": "https://lichess.org/@/nahhunte2018"
     },
     {
       "rank": 156,
@@ -1485,7 +1485,7 @@
     {
       "rank": 186,
       "username": "jeswin16231",
-      "games": 80,
+      "games": 81,
       "rating": 2455,
       "source": "Team",
       "profile": "https://lichess.org/@/jeswin16231"
@@ -2212,6 +2212,14 @@
     },
     {
       "rank": 277,
+      "username": "dzheva",
+      "games": 57,
+      "rating": 1903,
+      "source": "Team",
+      "profile": "https://lichess.org/@/dzheva"
+    },
+    {
+      "rank": 278,
       "username": "glevinp",
       "games": 57,
       "rating": 2040,
@@ -2219,7 +2227,7 @@
       "profile": "https://lichess.org/@/glevinp"
     },
     {
-      "rank": 278,
+      "rank": 279,
       "username": "deniz251881",
       "games": 56,
       "rating": 1805,
@@ -2227,7 +2235,7 @@
       "profile": "https://lichess.org/@/deniz251881"
     },
     {
-      "rank": 279,
+      "rank": 280,
       "username": "divitmotwani",
       "games": 56,
       "rating": 1780,
@@ -2235,7 +2243,7 @@
       "profile": "https://lichess.org/@/divitmotwani"
     },
     {
-      "rank": 280,
+      "rank": 281,
       "username": "seniru2014",
       "games": 56,
       "rating": 1888,
@@ -2243,7 +2251,7 @@
       "profile": "https://lichess.org/@/seniru2014"
     },
     {
-      "rank": 281,
+      "rank": 282,
       "username": "asg_brazil",
       "games": 55,
       "rating": 1988,
@@ -2251,7 +2259,7 @@
       "profile": "https://lichess.org/@/asg_brazil"
     },
     {
-      "rank": 282,
+      "rank": 283,
       "username": "ayuenmabiei",
       "games": 55,
       "rating": 2422,
@@ -2259,7 +2267,7 @@
       "profile": "https://lichess.org/@/ayuenmabiei"
     },
     {
-      "rank": 283,
+      "rank": 284,
       "username": "chinmaykedia",
       "games": 55,
       "rating": 2011,
@@ -2267,7 +2275,7 @@
       "profile": "https://lichess.org/@/chinmaykedia"
     },
     {
-      "rank": 284,
+      "rank": 285,
       "username": "knightwalker176",
       "games": 55,
       "rating": 1168,
@@ -2275,7 +2283,7 @@
       "profile": "https://lichess.org/@/knightwalker176"
     },
     {
-      "rank": 285,
+      "rank": 286,
       "username": "kxxn",
       "games": 55,
       "rating": 2123,
@@ -2283,7 +2291,7 @@
       "profile": "https://lichess.org/@/kxxn"
     },
     {
-      "rank": 286,
+      "rank": 287,
       "username": "sayedizhaan",
       "games": 55,
       "rating": 1472,
@@ -2291,20 +2299,12 @@
       "profile": "https://lichess.org/@/sayedizhaan"
     },
     {
-      "rank": 287,
+      "rank": 288,
       "username": "dmisbot",
       "games": 54,
       "rating": 2045,
       "source": "Team",
       "profile": "https://lichess.org/@/dmisbot"
-    },
-    {
-      "rank": 288,
-      "username": "dzheva",
-      "games": 54,
-      "rating": 1903,
-      "source": "Team",
-      "profile": "https://lichess.org/@/dzheva"
     },
     {
       "rank": 289,
@@ -2452,6 +2452,14 @@
     },
     {
       "rank": 307,
+      "username": "lfc1234",
+      "games": 49,
+      "rating": 1559,
+      "source": "Team",
+      "profile": "https://lichess.org/@/lfc1234"
+    },
+    {
+      "rank": 308,
       "username": "drbrou",
       "games": 48,
       "rating": 1500,
@@ -2459,7 +2467,7 @@
       "profile": "https://lichess.org/@/drbrou"
     },
     {
-      "rank": 308,
+      "rank": 309,
       "username": "dronp",
       "games": 48,
       "rating": 1331,
@@ -2467,7 +2475,7 @@
       "profile": "https://lichess.org/@/dronp"
     },
     {
-      "rank": 309,
+      "rank": 310,
       "username": "mostafashaban",
       "games": 48,
       "rating": 1935,
@@ -2475,7 +2483,7 @@
       "profile": "https://lichess.org/@/mostafashaban"
     },
     {
-      "rank": 310,
+      "rank": 311,
       "username": "shadowknight3000",
       "games": 48,
       "rating": 2007,
@@ -2483,7 +2491,7 @@
       "profile": "https://lichess.org/@/shadowknight3000"
     },
     {
-      "rank": 311,
+      "rank": 312,
       "username": "yusif_abdullayev777",
       "games": 48,
       "rating": 2026,
@@ -2491,7 +2499,7 @@
       "profile": "https://lichess.org/@/yusif_abdullayev777"
     },
     {
-      "rank": 312,
+      "rank": 313,
       "username": "ozgurbuber33yedek",
       "games": 48,
       "rating": 1352,
@@ -2499,7 +2507,7 @@
       "profile": "https://lichess.org/@/ozgurbuber33yedek"
     },
     {
-      "rank": 313,
+      "rank": 314,
       "username": "chessproalt",
       "games": 47,
       "rating": 2106,
@@ -2507,7 +2515,7 @@
       "profile": "https://lichess.org/@/chessproalt"
     },
     {
-      "rank": 314,
+      "rank": 315,
       "username": "didier_noan",
       "games": 47,
       "rating": 1813,
@@ -2515,7 +2523,7 @@
       "profile": "https://lichess.org/@/didier_noan"
     },
     {
-      "rank": 315,
+      "rank": 316,
       "username": "gabino2315",
       "games": 47,
       "rating": 1074,
@@ -2523,20 +2531,12 @@
       "profile": "https://lichess.org/@/gabino2315"
     },
     {
-      "rank": 316,
+      "rank": 317,
       "username": "jscoderchess",
       "games": 47,
       "rating": 2241,
       "source": "Team",
       "profile": "https://lichess.org/@/jscoderchess"
-    },
-    {
-      "rank": 317,
-      "username": "lfc1234",
-      "games": 47,
-      "rating": 1559,
-      "source": "Team",
-      "profile": "https://lichess.org/@/lfc1234"
     },
     {
       "rank": 318,
@@ -2692,6 +2692,14 @@
     },
     {
       "rank": 337,
+      "username": "donkapson",
+      "games": 43,
+      "rating": 2046,
+      "source": "Team",
+      "profile": "https://lichess.org/@/donkapson"
+    },
+    {
+      "rank": 338,
       "username": "jeff_e_chess",
       "games": 43,
       "rating": 2076,
@@ -2699,7 +2707,7 @@
       "profile": "https://lichess.org/@/jeff_e_chess"
     },
     {
-      "rank": 338,
+      "rank": 339,
       "username": "shivadthebest",
       "games": 43,
       "rating": 2003,
@@ -2707,7 +2715,7 @@
       "profile": "https://lichess.org/@/shivadthebest"
     },
     {
-      "rank": 339,
+      "rank": 340,
       "username": "tttishkn",
       "games": 43,
       "rating": 2443,
@@ -2715,7 +2723,7 @@
       "profile": "https://lichess.org/@/tttishkn"
     },
     {
-      "rank": 340,
+      "rank": 341,
       "username": "yasin_26",
       "games": 43,
       "rating": 2119,
@@ -2723,7 +2731,7 @@
       "profile": "https://lichess.org/@/yasin_26"
     },
     {
-      "rank": 341,
+      "rank": 342,
       "username": "yazido6",
       "games": 43,
       "rating": 1574,
@@ -2731,7 +2739,7 @@
       "profile": "https://lichess.org/@/yazido6"
     },
     {
-      "rank": 342,
+      "rank": 343,
       "username": "achilles969",
       "games": 42,
       "rating": 1685,
@@ -2739,7 +2747,7 @@
       "profile": "https://lichess.org/@/achilles969"
     },
     {
-      "rank": 343,
+      "rank": 344,
       "username": "altair190815",
       "games": 42,
       "rating": 1817,
@@ -2747,7 +2755,7 @@
       "profile": "https://lichess.org/@/altair190815"
     },
     {
-      "rank": 344,
+      "rank": 345,
       "username": "artemijsz",
       "games": 42,
       "rating": 1760,
@@ -2755,7 +2763,7 @@
       "profile": "https://lichess.org/@/artemijsz"
     },
     {
-      "rank": 345,
+      "rank": 346,
       "username": "hammer_strike",
       "games": 42,
       "rating": 1964,
@@ -2763,7 +2771,7 @@
       "profile": "https://lichess.org/@/hammer_strike"
     },
     {
-      "rank": 346,
+      "rank": 347,
       "username": "knightmare0981",
       "games": 42,
       "rating": 1500,
@@ -2771,7 +2779,7 @@
       "profile": "https://lichess.org/@/knightmare0981"
     },
     {
-      "rank": 347,
+      "rank": 348,
       "username": "knightmare_creature",
       "games": 42,
       "rating": 1985,
@@ -2779,7 +2787,7 @@
       "profile": "https://lichess.org/@/knightmare_creature"
     },
     {
-      "rank": 348,
+      "rank": 349,
       "username": "roman_belikw",
       "games": 42,
       "rating": 2005,
@@ -2787,7 +2795,7 @@
       "profile": "https://lichess.org/@/roman_belikw"
     },
     {
-      "rank": 349,
+      "rank": 350,
       "username": "sayanka123",
       "games": 42,
       "rating": 1284,
@@ -2795,7 +2803,7 @@
       "profile": "https://lichess.org/@/sayanka123"
     },
     {
-      "rank": 350,
+      "rank": 351,
       "username": "uv2019",
       "games": 42,
       "rating": 1772,
@@ -2803,7 +2811,7 @@
       "profile": "https://lichess.org/@/uv2019"
     },
     {
-      "rank": 351,
+      "rank": 352,
       "username": "biswadeepd2019",
       "games": 41,
       "rating": 1951,
@@ -2811,7 +2819,7 @@
       "profile": "https://lichess.org/@/biswadeepd2019"
     },
     {
-      "rank": 352,
+      "rank": 353,
       "username": "mechikaburademonking",
       "games": 41,
       "rating": 1921,
@@ -2819,7 +2827,7 @@
       "profile": "https://lichess.org/@/mechikaburademonking"
     },
     {
-      "rank": 353,
+      "rank": 354,
       "username": "andrenium",
       "games": 40,
       "rating": 1862,
@@ -2827,7 +2835,7 @@
       "profile": "https://lichess.org/@/andrenium"
     },
     {
-      "rank": 354,
+      "rank": 355,
       "username": "barrstephens",
       "games": 40,
       "rating": 1914,
@@ -2835,7 +2843,7 @@
       "profile": "https://lichess.org/@/barrstephens"
     },
     {
-      "rank": 355,
+      "rank": 356,
       "username": "choche",
       "games": 40,
       "rating": 1925,
@@ -2843,7 +2851,7 @@
       "profile": "https://lichess.org/@/choche"
     },
     {
-      "rank": 356,
+      "rank": 357,
       "username": "creek123",
       "games": 40,
       "rating": 2813,
@@ -2851,7 +2859,7 @@
       "profile": "https://lichess.org/@/creek123"
     },
     {
-      "rank": 357,
+      "rank": 358,
       "username": "entrenador3talentos",
       "games": 40,
       "rating": 2191,
@@ -2859,7 +2867,7 @@
       "profile": "https://lichess.org/@/entrenador3talentos"
     },
     {
-      "rank": 358,
+      "rank": 359,
       "username": "henrywis",
       "games": 40,
       "rating": 2105,
@@ -2867,7 +2875,7 @@
       "profile": "https://lichess.org/@/henrywis"
     },
     {
-      "rank": 359,
+      "rank": 360,
       "username": "jatheen2015",
       "games": 40,
       "rating": 776,
@@ -2875,7 +2883,7 @@
       "profile": "https://lichess.org/@/jatheen2015"
     },
     {
-      "rank": 360,
+      "rank": 361,
       "username": "m_econt",
       "games": 40,
       "rating": 2549,
@@ -2883,7 +2891,7 @@
       "profile": "https://lichess.org/@/m_econt"
     },
     {
-      "rank": 361,
+      "rank": 362,
       "username": "shaunmatthew",
       "games": 40,
       "rating": 2045,
@@ -2891,7 +2899,7 @@
       "profile": "https://lichess.org/@/shaunmatthew"
     },
     {
-      "rank": 362,
+      "rank": 363,
       "username": "agent-d4vd",
       "games": 39,
       "rating": 2095,
@@ -2899,7 +2907,7 @@
       "profile": "https://lichess.org/@/agent-d4vd"
     },
     {
-      "rank": 363,
+      "rank": 364,
       "username": "cristiano_suiii",
       "games": 39,
       "rating": 1846,
@@ -2907,7 +2915,15 @@
       "profile": "https://lichess.org/@/cristiano_suiii"
     },
     {
-      "rank": 364,
+      "rank": 365,
+      "username": "spiddey",
+      "games": 39,
+      "rating": 1872,
+      "source": "Team",
+      "profile": "https://lichess.org/@/spiddey"
+    },
+    {
+      "rank": 366,
       "username": "sewminaa",
       "games": 39,
       "rating": 1991,
@@ -2915,7 +2931,7 @@
       "profile": "https://lichess.org/@/sewminaa"
     },
     {
-      "rank": 365,
+      "rank": 367,
       "username": "adrian0302cuba",
       "games": 38,
       "rating": 2505,
@@ -2923,7 +2939,7 @@
       "profile": "https://lichess.org/@/adrian0302cuba"
     },
     {
-      "rank": 366,
+      "rank": 368,
       "username": "advikvishnu14",
       "games": 38,
       "rating": 1510,
@@ -2931,7 +2947,7 @@
       "profile": "https://lichess.org/@/advikvishnu14"
     },
     {
-      "rank": 367,
+      "rank": 369,
       "username": "arab-fischer",
       "games": 38,
       "rating": 2140,
@@ -2939,7 +2955,7 @@
       "profile": "https://lichess.org/@/arab-fischer"
     },
     {
-      "rank": 368,
+      "rank": 370,
       "username": "bccc_boys",
       "games": 38,
       "rating": 2070,
@@ -2947,7 +2963,7 @@
       "profile": "https://lichess.org/@/bccc_boys"
     },
     {
-      "rank": 369,
+      "rank": 371,
       "username": "beojfdfe",
       "games": 38,
       "rating": 958,
@@ -2955,7 +2971,15 @@
       "profile": "https://lichess.org/@/beojfdfe"
     },
     {
-      "rank": 370,
+      "rank": 372,
+      "username": "chesskingvivaan",
+      "games": 38,
+      "rating": 1846,
+      "source": "Team",
+      "profile": "https://lichess.org/@/chesskingvivaan"
+    },
+    {
+      "rank": 373,
       "username": "cristiann34",
       "games": 38,
       "rating": 2158,
@@ -2963,7 +2987,7 @@
       "profile": "https://lichess.org/@/cristiann34"
     },
     {
-      "rank": 371,
+      "rank": 374,
       "username": "denizbay14",
       "games": 38,
       "rating": 1334,
@@ -2971,15 +2995,7 @@
       "profile": "https://lichess.org/@/denizbay14"
     },
     {
-      "rank": 372,
-      "username": "donkapson",
-      "games": 38,
-      "rating": 2046,
-      "source": "Team",
-      "profile": "https://lichess.org/@/donkapson"
-    },
-    {
-      "rank": 373,
+      "rank": 375,
       "username": "hugonathan",
       "games": 38,
       "rating": 1517,
@@ -2987,7 +3003,7 @@
       "profile": "https://lichess.org/@/hugonathan"
     },
     {
-      "rank": 374,
+      "rank": 376,
       "username": "moabesp92",
       "games": 38,
       "rating": 1410,
@@ -2995,7 +3011,7 @@
       "profile": "https://lichess.org/@/moabesp92"
     },
     {
-      "rank": 375,
+      "rank": 377,
       "username": "oyinkans0la",
       "games": 38,
       "rating": 1574,
@@ -3003,7 +3019,7 @@
       "profile": "https://lichess.org/@/oyinkans0la"
     },
     {
-      "rank": 376,
+      "rank": 378,
       "username": "sreeragpk",
       "games": 38,
       "rating": 682,
@@ -3011,7 +3027,7 @@
       "profile": "https://lichess.org/@/sreeragpk"
     },
     {
-      "rank": 377,
+      "rank": 379,
       "username": "zadrod",
       "games": 38,
       "rating": 2201,
@@ -3019,7 +3035,7 @@
       "profile": "https://lichess.org/@/zadrod"
     },
     {
-      "rank": 378,
+      "rank": 380,
       "username": "achabacha2016",
       "games": 37,
       "rating": 1347,
@@ -3027,7 +3043,7 @@
       "profile": "https://lichess.org/@/achabacha2016"
     },
     {
-      "rank": 379,
+      "rank": 381,
       "username": "crazynightmare1",
       "games": 37,
       "rating": 2326,
@@ -3035,7 +3051,7 @@
       "profile": "https://lichess.org/@/crazynightmare1"
     },
     {
-      "rank": 380,
+      "rank": 382,
       "username": "grigoriy37ru",
       "games": 37,
       "rating": 2104,
@@ -3043,7 +3059,7 @@
       "profile": "https://lichess.org/@/grigoriy37ru"
     },
     {
-      "rank": 381,
+      "rank": 383,
       "username": "jaisshashank",
       "games": 37,
       "rating": 1206,
@@ -3051,7 +3067,7 @@
       "profile": "https://lichess.org/@/jaisshashank"
     },
     {
-      "rank": 382,
+      "rank": 384,
       "username": "littlebearbunnyfufu",
       "games": 37,
       "rating": 1882,
@@ -3059,7 +3075,7 @@
       "profile": "https://lichess.org/@/littlebearbunnyfufu"
     },
     {
-      "rank": 383,
+      "rank": 385,
       "username": "manuel83",
       "games": 37,
       "rating": 1878,
@@ -3067,7 +3083,7 @@
       "profile": "https://lichess.org/@/manuel83"
     },
     {
-      "rank": 384,
+      "rank": 386,
       "username": "teacher_gamer13",
       "games": 37,
       "rating": 1557,
@@ -3075,7 +3091,7 @@
       "profile": "https://lichess.org/@/teacher_gamer13"
     },
     {
-      "rank": 385,
+      "rank": 387,
       "username": "themindstein",
       "games": 37,
       "rating": 2432,
@@ -3083,7 +3099,7 @@
       "profile": "https://lichess.org/@/themindstein"
     },
     {
-      "rank": 386,
+      "rank": 388,
       "username": "xavmar",
       "games": 37,
       "rating": 1119,
@@ -3091,7 +3107,7 @@
       "profile": "https://lichess.org/@/xavmar"
     },
     {
-      "rank": 387,
+      "rank": 389,
       "username": "hanglai",
       "games": 36,
       "rating": 1603,
@@ -3099,7 +3115,7 @@
       "profile": "https://lichess.org/@/hanglai"
     },
     {
-      "rank": 388,
+      "rank": 390,
       "username": "norbertjayz",
       "games": 36,
       "rating": 2008,
@@ -3107,7 +3123,7 @@
       "profile": "https://lichess.org/@/norbertjayz"
     },
     {
-      "rank": 389,
+      "rank": 391,
       "username": "ritvikv15",
       "games": 36,
       "rating": 1957,
@@ -3115,7 +3131,7 @@
       "profile": "https://lichess.org/@/ritvikv15"
     },
     {
-      "rank": 390,
+      "rank": 392,
       "username": "sayantchess30",
       "games": 36,
       "rating": 1225,
@@ -3123,7 +3139,7 @@
       "profile": "https://lichess.org/@/sayantchess30"
     },
     {
-      "rank": 391,
+      "rank": 393,
       "username": "stealatinaco",
       "games": 36,
       "rating": 2417,
@@ -3131,7 +3147,7 @@
       "profile": "https://lichess.org/@/stealatinaco"
     },
     {
-      "rank": 392,
+      "rank": 394,
       "username": "demian_sh",
       "games": 35,
       "rating": 1521,
@@ -3139,7 +3155,7 @@
       "profile": "https://lichess.org/@/demian_sh"
     },
     {
-      "rank": 393,
+      "rank": 395,
       "username": "gari-2017",
       "games": 35,
       "rating": 1650,
@@ -3147,7 +3163,7 @@
       "profile": "https://lichess.org/@/gari-2017"
     },
     {
-      "rank": 394,
+      "rank": 396,
       "username": "hades008",
       "games": 35,
       "rating": 1776,
@@ -3155,7 +3171,7 @@
       "profile": "https://lichess.org/@/hades008"
     },
     {
-      "rank": 395,
+      "rank": 397,
       "username": "ivi_01",
       "games": 35,
       "rating": 2096,
@@ -3163,7 +3179,7 @@
       "profile": "https://lichess.org/@/ivi_01"
     },
     {
-      "rank": 396,
+      "rank": 398,
       "username": "kasrazarei",
       "games": 35,
       "rating": 1224,
@@ -3171,7 +3187,7 @@
       "profile": "https://lichess.org/@/kasrazarei"
     },
     {
-      "rank": 397,
+      "rank": 399,
       "username": "landecho21",
       "games": 35,
       "rating": 1761,
@@ -3179,7 +3195,7 @@
       "profile": "https://lichess.org/@/landecho21"
     },
     {
-      "rank": 398,
+      "rank": 400,
       "username": "methika-2019",
       "games": 35,
       "rating": 1367,
@@ -3187,7 +3203,7 @@
       "profile": "https://lichess.org/@/methika-2019"
     },
     {
-      "rank": 399,
+      "rank": 401,
       "username": "pedang_pusaka",
       "games": 35,
       "rating": 2295,
@@ -3195,7 +3211,7 @@
       "profile": "https://lichess.org/@/pedang_pusaka"
     },
     {
-      "rank": 400,
+      "rank": 402,
       "username": "bandara2012minila",
       "games": 34,
       "rating": 2005,
@@ -3203,7 +3219,7 @@
       "profile": "https://lichess.org/@/bandara2012minila"
     },
     {
-      "rank": 401,
+      "rank": 403,
       "username": "checkmateking711",
       "games": 34,
       "rating": 1931,
@@ -3211,7 +3227,7 @@
       "profile": "https://lichess.org/@/checkmateking711"
     },
     {
-      "rank": 402,
+      "rank": 404,
       "username": "d_personal_fire",
       "games": 34,
       "rating": 2071,
@@ -3219,7 +3235,7 @@
       "profile": "https://lichess.org/@/d_personal_fire"
     },
     {
-      "rank": 403,
+      "rank": 405,
       "username": "dhananjay2106",
       "games": 34,
       "rating": 1673,
@@ -3227,7 +3243,7 @@
       "profile": "https://lichess.org/@/dhananjay2106"
     },
     {
-      "rank": 404,
+      "rank": 406,
       "username": "funkmasterche22",
       "games": 34,
       "rating": 1545,
@@ -3235,7 +3251,7 @@
       "profile": "https://lichess.org/@/funkmasterche22"
     },
     {
-      "rank": 405,
+      "rank": 407,
       "username": "goal3000ratingg",
       "games": 34,
       "rating": 2289,
@@ -3243,7 +3259,7 @@
       "profile": "https://lichess.org/@/goal3000ratingg"
     },
     {
-      "rank": 406,
+      "rank": 408,
       "username": "juramarius",
       "games": 34,
       "rating": 1856,
@@ -3251,7 +3267,7 @@
       "profile": "https://lichess.org/@/juramarius"
     },
     {
-      "rank": 407,
+      "rank": 409,
       "username": "prom2014",
       "games": 34,
       "rating": 2315,
@@ -3259,7 +3275,7 @@
       "profile": "https://lichess.org/@/prom2014"
     },
     {
-      "rank": 408,
+      "rank": 410,
       "username": "queenwithknight",
       "games": 34,
       "rating": 929,
@@ -3267,7 +3283,7 @@
       "profile": "https://lichess.org/@/queenwithknight"
     },
     {
-      "rank": 409,
+      "rank": 411,
       "username": "ranajay_basu",
       "games": 34,
       "rating": 2106,
@@ -3275,7 +3291,7 @@
       "profile": "https://lichess.org/@/ranajay_basu"
     },
     {
-      "rank": 410,
+      "rank": 412,
       "username": "tks-jack-williamf1",
       "games": 34,
       "rating": 1207,
@@ -3283,7 +3299,7 @@
       "profile": "https://lichess.org/@/tks-jack-williamf1"
     },
     {
-      "rank": 411,
+      "rank": 413,
       "username": "alperensarikaya",
       "games": 33,
       "rating": 1625,
@@ -3291,7 +3307,7 @@
       "profile": "https://lichess.org/@/alperensarikaya"
     },
     {
-      "rank": 412,
+      "rank": 414,
       "username": "beserker2014",
       "games": 33,
       "rating": 2627,
@@ -3299,7 +3315,7 @@
       "profile": "https://lichess.org/@/beserker2014"
     },
     {
-      "rank": 413,
+      "rank": 415,
       "username": "bluesman21",
       "games": 33,
       "rating": 2070,
@@ -3307,7 +3323,7 @@
       "profile": "https://lichess.org/@/bluesman21"
     },
     {
-      "rank": 414,
+      "rank": 416,
       "username": "bongcloudmaster41",
       "games": 33,
       "rating": 1954,
@@ -3315,7 +3331,7 @@
       "profile": "https://lichess.org/@/bongcloudmaster41"
     },
     {
-      "rank": 415,
+      "rank": 417,
       "username": "chang25",
       "games": 33,
       "rating": 1920,
@@ -3323,7 +3339,7 @@
       "profile": "https://lichess.org/@/chang25"
     },
     {
-      "rank": 416,
+      "rank": 418,
       "username": "dogu23232323",
       "games": 33,
       "rating": 1786,
@@ -3331,7 +3347,7 @@
       "profile": "https://lichess.org/@/dogu23232323"
     },
     {
-      "rank": 417,
+      "rank": 419,
       "username": "erster-mischa",
       "games": 33,
       "rating": 1947,
@@ -3339,7 +3355,7 @@
       "profile": "https://lichess.org/@/erster-mischa"
     },
     {
-      "rank": 418,
+      "rank": 420,
       "username": "fireflash_2013",
       "games": 33,
       "rating": 1573,
@@ -3347,7 +3363,7 @@
       "profile": "https://lichess.org/@/fireflash_2013"
     },
     {
-      "rank": 419,
+      "rank": 421,
       "username": "jack2212",
       "games": 33,
       "rating": 2721,
@@ -3355,7 +3371,7 @@
       "profile": "https://lichess.org/@/jack2212"
     },
     {
-      "rank": 420,
+      "rank": 422,
       "username": "lovewillfindaway",
       "games": 33,
       "rating": 2251,
@@ -3363,7 +3379,7 @@
       "profile": "https://lichess.org/@/lovewillfindaway"
     },
     {
-      "rank": 421,
+      "rank": 423,
       "username": "paul_moseri",
       "games": 33,
       "rating": 2316,
@@ -3371,15 +3387,7 @@
       "profile": "https://lichess.org/@/paul_moseri"
     },
     {
-      "rank": 422,
-      "username": "spiddey",
-      "games": 33,
-      "rating": 1872,
-      "source": "Team",
-      "profile": "https://lichess.org/@/spiddey"
-    },
-    {
-      "rank": 423,
+      "rank": 424,
       "username": "xyz_ianuarie_2023",
       "games": 33,
       "rating": 1856,
@@ -3387,7 +3395,7 @@
       "profile": "https://lichess.org/@/xyz_ianuarie_2023"
     },
     {
-      "rank": 424,
+      "rank": 425,
       "username": "iam_alien",
       "games": 32,
       "rating": 1982,
@@ -3395,7 +3403,7 @@
       "profile": "https://lichess.org/@/iam_alien"
     },
     {
-      "rank": 425,
+      "rank": 426,
       "username": "jeermoregurgeh",
       "games": 32,
       "rating": 2364,
@@ -3403,7 +3411,7 @@
       "profile": "https://lichess.org/@/jeermoregurgeh"
     },
     {
-      "rank": 426,
+      "rank": 427,
       "username": "mie2017",
       "games": 32,
       "rating": 2342,
@@ -3411,7 +3419,7 @@
       "profile": "https://lichess.org/@/mie2017"
     },
     {
-      "rank": 427,
+      "rank": 428,
       "username": "miha1l2015",
       "games": 32,
       "rating": 1500,
@@ -3419,7 +3427,7 @@
       "profile": "https://lichess.org/@/miha1l2015"
     },
     {
-      "rank": 428,
+      "rank": 429,
       "username": "mr_prince9",
       "games": 32,
       "rating": 2739,
@@ -3427,7 +3435,7 @@
       "profile": "https://lichess.org/@/mr_prince9"
     },
     {
-      "rank": 429,
+      "rank": 430,
       "username": "ahmedmasternajmal",
       "games": 31,
       "rating": 1730,
@@ -3435,7 +3443,7 @@
       "profile": "https://lichess.org/@/ahmedmasternajmal"
     },
     {
-      "rank": 430,
+      "rank": 431,
       "username": "arnol7774",
       "games": 31,
       "rating": 1844,
@@ -3443,7 +3451,7 @@
       "profile": "https://lichess.org/@/arnol7774"
     },
     {
-      "rank": 431,
+      "rank": 432,
       "username": "josej84",
       "games": 31,
       "rating": 819,
@@ -3451,7 +3459,7 @@
       "profile": "https://lichess.org/@/josej84"
     },
     {
-      "rank": 432,
+      "rank": 433,
       "username": "magnuscarlsen965",
       "games": 31,
       "rating": 1537,
@@ -3459,7 +3467,7 @@
       "profile": "https://lichess.org/@/magnuscarlsen965"
     },
     {
-      "rank": 433,
+      "rank": 434,
       "username": "mpumsi_msubath",
       "games": 31,
       "rating": 2123,
@@ -3467,7 +3475,7 @@
       "profile": "https://lichess.org/@/mpumsi_msubath"
     },
     {
-      "rank": 434,
+      "rank": 435,
       "username": "nuraliiiii",
       "games": 31,
       "rating": 2319,
@@ -3475,7 +3483,7 @@
       "profile": "https://lichess.org/@/nuraliiiii"
     },
     {
-      "rank": 435,
+      "rank": 436,
       "username": "oocwastaf",
       "games": 31,
       "rating": 1911,
@@ -3483,7 +3491,7 @@
       "profile": "https://lichess.org/@/oocwastaf"
     },
     {
-      "rank": 436,
+      "rank": 437,
       "username": "steveeey12",
       "games": 31,
       "rating": 1165,
@@ -3491,7 +3499,7 @@
       "profile": "https://lichess.org/@/steveeey12"
     },
     {
-      "rank": 437,
+      "rank": 438,
       "username": "adrianz1001",
       "games": 30,
       "rating": 1873,
@@ -3499,7 +3507,7 @@
       "profile": "https://lichess.org/@/adrianz1001"
     },
     {
-      "rank": 438,
+      "rank": 439,
       "username": "candidatesalazar",
       "games": 30,
       "rating": 2445,
@@ -3507,7 +3515,7 @@
       "profile": "https://lichess.org/@/candidatesalazar"
     },
     {
-      "rank": 439,
+      "rank": 440,
       "username": "josua91",
       "games": 30,
       "rating": 1517,
@@ -3515,7 +3523,7 @@
       "profile": "https://lichess.org/@/josua91"
     },
     {
-      "rank": 440,
+      "rank": 441,
       "username": "l_gonchiy_l",
       "games": 30,
       "rating": 1467,
@@ -3523,7 +3531,7 @@
       "profile": "https://lichess.org/@/l_gonchiy_l"
     },
     {
-      "rank": 441,
+      "rank": 442,
       "username": "mali67",
       "games": 30,
       "rating": 2285,
@@ -3531,7 +3539,7 @@
       "profile": "https://lichess.org/@/mali67"
     },
     {
-      "rank": 442,
+      "rank": 443,
       "username": "maslenkov_sergey",
       "games": 30,
       "rating": 2108,
@@ -3539,7 +3547,7 @@
       "profile": "https://lichess.org/@/maslenkov_sergey"
     },
     {
-      "rank": 443,
+      "rank": 444,
       "username": "mr_kavin",
       "games": 30,
       "rating": 2626,
@@ -3547,7 +3555,7 @@
       "profile": "https://lichess.org/@/mr_kavin"
     },
     {
-      "rank": 444,
+      "rank": 445,
       "username": "sapphire_neon_cactus",
       "games": 30,
       "rating": 2088,
@@ -3555,7 +3563,7 @@
       "profile": "https://lichess.org/@/sapphire_neon_cactus"
     },
     {
-      "rank": 445,
+      "rank": 446,
       "username": "accidentalgenius_mp5",
       "games": 29,
       "rating": 2368,
@@ -3563,7 +3571,7 @@
       "profile": "https://lichess.org/@/accidentalgenius_mp5"
     },
     {
-      "rank": 446,
+      "rank": 447,
       "username": "alanbanangoi",
       "games": 29,
       "rating": 1509,
@@ -3571,7 +3579,7 @@
       "profile": "https://lichess.org/@/alanbanangoi"
     },
     {
-      "rank": 447,
+      "rank": 448,
       "username": "camilo-y-evaluna",
       "games": 29,
       "rating": 2466,
@@ -3579,7 +3587,7 @@
       "profile": "https://lichess.org/@/camilo-y-evaluna"
     },
     {
-      "rank": 448,
+      "rank": 449,
       "username": "changany17",
       "games": 29,
       "rating": 1583,
@@ -3587,7 +3595,7 @@
       "profile": "https://lichess.org/@/changany17"
     },
     {
-      "rank": 449,
+      "rank": 450,
       "username": "drdrunkenstein_isbac",
       "games": 29,
       "rating": 1475,
@@ -3595,7 +3603,7 @@
       "profile": "https://lichess.org/@/drdrunkenstein_isbac"
     },
     {
-      "rank": 450,
+      "rank": 451,
       "username": "espino13",
       "games": 29,
       "rating": 1663,
@@ -3603,7 +3611,7 @@
       "profile": "https://lichess.org/@/espino13"
     },
     {
-      "rank": 451,
+      "rank": 452,
       "username": "horace_altman",
       "games": 29,
       "rating": 2484,
@@ -3611,7 +3619,7 @@
       "profile": "https://lichess.org/@/horace_altman"
     },
     {
-      "rank": 452,
+      "rank": 453,
       "username": "m_s_dhoni_07",
       "games": 29,
       "rating": 1884,
@@ -3619,7 +3627,7 @@
       "profile": "https://lichess.org/@/m_s_dhoni_07"
     },
     {
-      "rank": 453,
+      "rank": 454,
       "username": "marcospereira",
       "games": 29,
       "rating": 1791,
@@ -3627,7 +3635,7 @@
       "profile": "https://lichess.org/@/marcospereira"
     },
     {
-      "rank": 454,
+      "rank": 455,
       "username": "mikhailtalcoded",
       "games": 29,
       "rating": 2060,
@@ -3635,7 +3643,7 @@
       "profile": "https://lichess.org/@/mikhailtalcoded"
     },
     {
-      "rank": 455,
+      "rank": 456,
       "username": "minebaby",
       "games": 29,
       "rating": 2022,
@@ -3643,7 +3651,7 @@
       "profile": "https://lichess.org/@/minebaby"
     },
     {
-      "rank": 456,
+      "rank": 457,
       "username": "pelethirdstar",
       "games": 29,
       "rating": 2167,
@@ -3651,7 +3659,7 @@
       "profile": "https://lichess.org/@/pelethirdstar"
     },
     {
-      "rank": 457,
+      "rank": 458,
       "username": "ppp12362332",
       "games": 29,
       "rating": 1461,
@@ -3659,7 +3667,7 @@
       "profile": "https://lichess.org/@/ppp12362332"
     },
     {
-      "rank": 458,
+      "rank": 459,
       "username": "shatishalpha",
       "games": 29,
       "rating": 2189,
@@ -3667,7 +3675,7 @@
       "profile": "https://lichess.org/@/shatishalpha"
     },
     {
-      "rank": 459,
+      "rank": 460,
       "username": "winningk",
       "games": 29,
       "rating": 1175,
@@ -3675,7 +3683,7 @@
       "profile": "https://lichess.org/@/winningk"
     },
     {
-      "rank": 460,
+      "rank": 461,
       "username": "yzl2012",
       "games": 29,
       "rating": 2976,
@@ -3683,7 +3691,7 @@
       "profile": "https://lichess.org/@/yzl2012"
     },
     {
-      "rank": 461,
+      "rank": 462,
       "username": "arnav_venkatesh",
       "games": 28,
       "rating": 1424,
@@ -3691,7 +3699,7 @@
       "profile": "https://lichess.org/@/arnav_venkatesh"
     },
     {
-      "rank": 462,
+      "rank": 463,
       "username": "ayanshuraj",
       "games": 28,
       "rating": 2150,
@@ -3699,7 +3707,7 @@
       "profile": "https://lichess.org/@/ayanshuraj"
     },
     {
-      "rank": 463,
+      "rank": 464,
       "username": "babymax007",
       "games": 28,
       "rating": 1324,
@@ -3707,7 +3715,7 @@
       "profile": "https://lichess.org/@/babymax007"
     },
     {
-      "rank": 464,
+      "rank": 465,
       "username": "bullet_master77",
       "games": 28,
       "rating": 2284,
@@ -3715,7 +3723,7 @@
       "profile": "https://lichess.org/@/bullet_master77"
     },
     {
-      "rank": 465,
+      "rank": 466,
       "username": "mehrsamzarei",
       "games": 28,
       "rating": 647,
@@ -3723,7 +3731,7 @@
       "profile": "https://lichess.org/@/mehrsamzarei"
     },
     {
-      "rank": 466,
+      "rank": 467,
       "username": "muzhanov_semen",
       "games": 28,
       "rating": 1296,
@@ -3731,7 +3739,7 @@
       "profile": "https://lichess.org/@/muzhanov_semen"
     },
     {
-      "rank": 467,
+      "rank": 468,
       "username": "sac_the_queen09",
       "games": 28,
       "rating": 1500,
@@ -3739,7 +3747,7 @@
       "profile": "https://lichess.org/@/sac_the_queen09"
     },
     {
-      "rank": 468,
+      "rank": 469,
       "username": "siddhu_ccs",
       "games": 28,
       "rating": 2033,
@@ -3747,7 +3755,7 @@
       "profile": "https://lichess.org/@/siddhu_ccs"
     },
     {
-      "rank": 469,
+      "rank": 470,
       "username": "tej_sahishna",
       "games": 28,
       "rating": 1343,
@@ -3755,7 +3763,7 @@
       "profile": "https://lichess.org/@/tej_sahishna"
     },
     {
-      "rank": 470,
+      "rank": 471,
       "username": "warriorman123",
       "games": 28,
       "rating": 1851,
@@ -3763,7 +3771,7 @@
       "profile": "https://lichess.org/@/warriorman123"
     },
     {
-      "rank": 471,
+      "rank": 472,
       "username": "ahok66_jabar",
       "games": 27,
       "rating": 1959,
@@ -3771,7 +3779,7 @@
       "profile": "https://lichess.org/@/ahok66_jabar"
     },
     {
-      "rank": 472,
+      "rank": 473,
       "username": "chessbypixelman",
       "games": 27,
       "rating": 1646,
@@ -3779,7 +3787,7 @@
       "profile": "https://lichess.org/@/chessbypixelman"
     },
     {
-      "rank": 473,
+      "rank": 474,
       "username": "chimia_2012",
       "games": 27,
       "rating": 1908,
@@ -3787,7 +3795,7 @@
       "profile": "https://lichess.org/@/chimia_2012"
     },
     {
-      "rank": 474,
+      "rank": 475,
       "username": "dovkidze",
       "games": 27,
       "rating": 2278,
@@ -3795,7 +3803,7 @@
       "profile": "https://lichess.org/@/dovkidze"
     },
     {
-      "rank": 475,
+      "rank": 476,
       "username": "galactic-girl",
       "games": 27,
       "rating": 2157,
@@ -3803,20 +3811,12 @@
       "profile": "https://lichess.org/@/galactic-girl"
     },
     {
-      "rank": 476,
+      "rank": 477,
       "username": "heeyyet",
       "games": 27,
       "rating": 1747,
       "source": "Team",
       "profile": "https://lichess.org/@/heeyyet"
-    },
-    {
-      "rank": 477,
-      "username": "jeziorsa",
-      "games": 27,
-      "rating": 2269,
-      "source": "Team",
-      "profile": "https://lichess.org/@/jeziorsa"
     },
     {
       "rank": 478,
@@ -3908,6 +3908,14 @@
     },
     {
       "rank": 489,
+      "username": "jeziorsa",
+      "games": 26,
+      "rating": 2269,
+      "source": "Team",
+      "profile": "https://lichess.org/@/jeziorsa"
+    },
+    {
+      "rank": 490,
       "username": "kkrrbd",
       "games": 26,
       "rating": 2037,
@@ -3915,7 +3923,7 @@
       "profile": "https://lichess.org/@/kkrrbd"
     },
     {
-      "rank": 490,
+      "rank": 491,
       "username": "minddestroyerchess",
       "games": 26,
       "rating": 2837,
@@ -3923,7 +3931,7 @@
       "profile": "https://lichess.org/@/minddestroyerchess"
     },
     {
-      "rank": 491,
+      "rank": 492,
       "username": "onurozcan2018",
       "games": 26,
       "rating": 1848,
@@ -3931,7 +3939,7 @@
       "profile": "https://lichess.org/@/onurozcan2018"
     },
     {
-      "rank": 492,
+      "rank": 493,
       "username": "viansharma",
       "games": 26,
       "rating": 1531,
@@ -3939,7 +3947,7 @@
       "profile": "https://lichess.org/@/viansharma"
     },
     {
-      "rank": 493,
+      "rank": 494,
       "username": "vijayakumar31591",
       "games": 26,
       "rating": 1520,
@@ -3947,20 +3955,12 @@
       "profile": "https://lichess.org/@/vijayakumar31591"
     },
     {
-      "rank": 494,
+      "rank": 495,
       "username": "sumantchippali",
       "games": 26,
       "rating": 1465,
       "source": "Team",
       "profile": "https://lichess.org/@/sumantchippali"
-    },
-    {
-      "rank": 495,
-      "username": "alexnovikov2025",
-      "games": 25,
-      "rating": 1843,
-      "source": "Team",
-      "profile": "https://lichess.org/@/alexnovikov2025"
     },
     {
       "rank": 496,
@@ -4316,14 +4316,6 @@
     },
     {
       "rank": 540,
-      "username": "bexruzgm",
-      "games": 22,
-      "rating": 1738,
-      "source": "Team",
-      "profile": "https://lichess.org/@/bexruzgm"
-    },
-    {
-      "rank": 541,
       "username": "bitkelbangali",
       "games": 22,
       "rating": 2134,
@@ -4331,15 +4323,7 @@
       "profile": "https://lichess.org/@/bitkelbangali"
     },
     {
-      "rank": 542,
-      "username": "chesskingvivaan",
-      "games": 22,
-      "rating": 1846,
-      "source": "Team",
-      "profile": "https://lichess.org/@/chesskingvivaan"
-    },
-    {
-      "rank": 543,
+      "rank": 541,
       "username": "crypticcraze",
       "games": 22,
       "rating": 1336,
@@ -4347,7 +4331,7 @@
       "profile": "https://lichess.org/@/crypticcraze"
     },
     {
-      "rank": 544,
+      "rank": 542,
       "username": "eel9",
       "games": 22,
       "rating": 2334,
@@ -4355,7 +4339,7 @@
       "profile": "https://lichess.org/@/eel9"
     },
     {
-      "rank": 545,
+      "rank": 543,
       "username": "forkingknight15",
       "games": 22,
       "rating": 1890,
@@ -4363,7 +4347,7 @@
       "profile": "https://lichess.org/@/forkingknight15"
     },
     {
-      "rank": 546,
+      "rank": 544,
       "username": "godschild_1",
       "games": 22,
       "rating": 2071,
@@ -4371,7 +4355,7 @@
       "profile": "https://lichess.org/@/godschild_1"
     },
     {
-      "rank": 547,
+      "rank": 545,
       "username": "hariharan45090823",
       "games": 22,
       "rating": 2012,
@@ -4379,7 +4363,7 @@
       "profile": "https://lichess.org/@/hariharan45090823"
     },
     {
-      "rank": 548,
+      "rank": 546,
       "username": "itzreal67legend",
       "games": 22,
       "rating": 1778,
@@ -4387,7 +4371,7 @@
       "profile": "https://lichess.org/@/itzreal67legend"
     },
     {
-      "rank": 549,
+      "rank": 547,
       "username": "kazanan90",
       "games": 22,
       "rating": 1447,
@@ -4395,7 +4379,7 @@
       "profile": "https://lichess.org/@/kazanan90"
     },
     {
-      "rank": 550,
+      "rank": 548,
       "username": "kirillonn",
       "games": 22,
       "rating": 1771,
@@ -4403,7 +4387,7 @@
       "profile": "https://lichess.org/@/kirillonn"
     },
     {
-      "rank": 551,
+      "rank": 549,
       "username": "rambo-tiger-3000",
       "games": 22,
       "rating": 2520,
@@ -4411,7 +4395,7 @@
       "profile": "https://lichess.org/@/rambo-tiger-3000"
     },
     {
-      "rank": 552,
+      "rank": 550,
       "username": "splitik",
       "games": 22,
       "rating": 1252,
@@ -4419,7 +4403,7 @@
       "profile": "https://lichess.org/@/splitik"
     },
     {
-      "rank": 553,
+      "rank": 551,
       "username": "tim_aminov",
       "games": 22,
       "rating": 2247,
@@ -4427,7 +4411,7 @@
       "profile": "https://lichess.org/@/tim_aminov"
     },
     {
-      "rank": 554,
+      "rank": 552,
       "username": "tsporawagamage",
       "games": 22,
       "rating": 1520,
@@ -4435,7 +4419,7 @@
       "profile": "https://lichess.org/@/tsporawagamage"
     },
     {
-      "rank": 555,
+      "rank": 553,
       "username": "tusharkdas",
       "games": 22,
       "rating": 2184,
@@ -4443,7 +4427,7 @@
       "profile": "https://lichess.org/@/tusharkdas"
     },
     {
-      "rank": 556,
+      "rank": 554,
       "username": "ultrasecond",
       "games": 22,
       "rating": 2017,
@@ -4451,7 +4435,7 @@
       "profile": "https://lichess.org/@/ultrasecond"
     },
     {
-      "rank": 557,
+      "rank": 555,
       "username": "virat1sem",
       "games": 22,
       "rating": 2405,
@@ -4459,7 +4443,7 @@
       "profile": "https://lichess.org/@/virat1sem"
     },
     {
-      "rank": 558,
+      "rank": 556,
       "username": "winerme",
       "games": 22,
       "rating": 1709,
@@ -4467,7 +4451,7 @@
       "profile": "https://lichess.org/@/winerme"
     },
     {
-      "rank": 559,
+      "rank": 557,
       "username": "thierry_michel",
       "games": 22,
       "rating": 1396,
@@ -4475,7 +4459,7 @@
       "profile": "https://lichess.org/@/thierry_michel"
     },
     {
-      "rank": 560,
+      "rank": 558,
       "username": "aaaahhhoo",
       "games": 21,
       "rating": 1664,
@@ -4483,7 +4467,7 @@
       "profile": "https://lichess.org/@/aaaahhhoo"
     },
     {
-      "rank": 561,
+      "rank": 559,
       "username": "abdullah_al_faouri",
       "games": 21,
       "rating": 1075,
@@ -4491,7 +4475,7 @@
       "profile": "https://lichess.org/@/abdullah_al_faouri"
     },
     {
-      "rank": 562,
+      "rank": 560,
       "username": "abubakrdt",
       "games": 21,
       "rating": 2558,
@@ -4499,7 +4483,7 @@
       "profile": "https://lichess.org/@/abubakrdt"
     },
     {
-      "rank": 563,
+      "rank": 561,
       "username": "bartholomew1234",
       "games": 21,
       "rating": 1540,
@@ -4507,7 +4491,7 @@
       "profile": "https://lichess.org/@/bartholomew1234"
     },
     {
-      "rank": 564,
+      "rank": 562,
       "username": "bobby_f1she",
       "games": 21,
       "rating": 2125,
@@ -4515,7 +4499,7 @@
       "profile": "https://lichess.org/@/bobby_f1she"
     },
     {
-      "rank": 565,
+      "rank": 563,
       "username": "cakung_iwan",
       "games": 21,
       "rating": 1635,
@@ -4523,7 +4507,7 @@
       "profile": "https://lichess.org/@/cakung_iwan"
     },
     {
-      "rank": 566,
+      "rank": 564,
       "username": "dakshrustagi16",
       "games": 21,
       "rating": 1679,
@@ -4531,7 +4515,7 @@
       "profile": "https://lichess.org/@/dakshrustagi16"
     },
     {
-      "rank": 567,
+      "rank": 565,
       "username": "elmejor365",
       "games": 21,
       "rating": 2144,
@@ -4539,7 +4523,7 @@
       "profile": "https://lichess.org/@/elmejor365"
     },
     {
-      "rank": 568,
+      "rank": 566,
       "username": "gpeter1357",
       "games": 21,
       "rating": 1956,
@@ -4547,7 +4531,7 @@
       "profile": "https://lichess.org/@/gpeter1357"
     },
     {
-      "rank": 569,
+      "rank": 567,
       "username": "harjunabetter",
       "games": 21,
       "rating": 1050,
@@ -4555,15 +4539,7 @@
       "profile": "https://lichess.org/@/harjunabetter"
     },
     {
-      "rank": 570,
-      "username": "juan_gto07",
-      "games": 21,
-      "rating": 1913,
-      "source": "Team",
-      "profile": "https://lichess.org/@/juan_gto07"
-    },
-    {
-      "rank": 571,
+      "rank": 568,
       "username": "mher444",
       "games": 21,
       "rating": 2119,
@@ -4571,7 +4547,7 @@
       "profile": "https://lichess.org/@/mher444"
     },
     {
-      "rank": 572,
+      "rank": 569,
       "username": "nbafinalsmvp23",
       "games": 21,
       "rating": 2596,
@@ -4579,7 +4555,7 @@
       "profile": "https://lichess.org/@/nbafinalsmvp23"
     },
     {
-      "rank": 573,
+      "rank": 570,
       "username": "renalt1234",
       "games": 21,
       "rating": 2178,
@@ -4587,7 +4563,7 @@
       "profile": "https://lichess.org/@/renalt1234"
     },
     {
-      "rank": 574,
+      "rank": 571,
       "username": "scstar",
       "games": 21,
       "rating": 2213,
@@ -4595,7 +4571,7 @@
       "profile": "https://lichess.org/@/scstar"
     },
     {
-      "rank": 575,
+      "rank": 572,
       "username": "vova9871",
       "games": 21,
       "rating": 1205,
@@ -4603,7 +4579,7 @@
       "profile": "https://lichess.org/@/vova9871"
     },
     {
-      "rank": 576,
+      "rank": 573,
       "username": "yoseph2013",
       "games": 21,
       "rating": 3079,
@@ -4611,7 +4587,15 @@
       "profile": "https://lichess.org/@/yoseph2013"
     },
     {
-      "rank": 577,
+      "rank": 574,
+      "username": "alexnovikov2025",
+      "games": 20,
+      "rating": 1843,
+      "source": "Team",
+      "profile": "https://lichess.org/@/alexnovikov2025"
+    },
+    {
+      "rank": 575,
       "username": "ayushsnair",
       "games": 20,
       "rating": 2103,
@@ -4619,7 +4603,7 @@
       "profile": "https://lichess.org/@/ayushsnair"
     },
     {
-      "rank": 578,
+      "rank": 576,
       "username": "bhphamtienquoc",
       "games": 20,
       "rating": 1310,
@@ -4627,7 +4611,7 @@
       "profile": "https://lichess.org/@/bhphamtienquoc"
     },
     {
-      "rank": 579,
+      "rank": 577,
       "username": "bro-2025",
       "games": 20,
       "rating": 2462,
@@ -4635,7 +4619,7 @@
       "profile": "https://lichess.org/@/bro-2025"
     },
     {
-      "rank": 580,
+      "rank": 578,
       "username": "camioniut",
       "games": 20,
       "rating": 1500,
@@ -4643,7 +4627,7 @@
       "profile": "https://lichess.org/@/camioniut"
     },
     {
-      "rank": 581,
+      "rank": 579,
       "username": "chess-bomber-alex",
       "games": 20,
       "rating": 1737,
@@ -4651,7 +4635,7 @@
       "profile": "https://lichess.org/@/chess-bomber-alex"
     },
     {
-      "rank": 582,
+      "rank": 580,
       "username": "chesslh",
       "games": 20,
       "rating": 2412,
@@ -4659,7 +4643,7 @@
       "profile": "https://lichess.org/@/chesslh"
     },
     {
-      "rank": 583,
+      "rank": 581,
       "username": "destinecrow444",
       "games": 20,
       "rating": 2376,
@@ -4667,7 +4651,7 @@
       "profile": "https://lichess.org/@/destinecrow444"
     },
     {
-      "rank": 584,
+      "rank": 582,
       "username": "hogwartspro2",
       "games": 20,
       "rating": 2273,
@@ -4675,7 +4659,7 @@
       "profile": "https://lichess.org/@/hogwartspro2"
     },
     {
-      "rank": 585,
+      "rank": 583,
       "username": "hungryfox",
       "games": 20,
       "rating": 1291,
@@ -4683,7 +4667,7 @@
       "profile": "https://lichess.org/@/hungryfox"
     },
     {
-      "rank": 586,
+      "rank": 584,
       "username": "izaan_2016",
       "games": 20,
       "rating": 2092,
@@ -4691,7 +4675,7 @@
       "profile": "https://lichess.org/@/izaan_2016"
     },
     {
-      "rank": 587,
+      "rank": 585,
       "username": "masonsixseven",
       "games": 20,
       "rating": 1394,
@@ -4699,7 +4683,7 @@
       "profile": "https://lichess.org/@/masonsixseven"
     },
     {
-      "rank": 588,
+      "rank": 586,
       "username": "menczelkissnandi",
       "games": 20,
       "rating": 2175,
@@ -4707,7 +4691,7 @@
       "profile": "https://lichess.org/@/menczelkissnandi"
     },
     {
-      "rank": 589,
+      "rank": 587,
       "username": "moonstone25",
       "games": 20,
       "rating": 1779,
@@ -4715,7 +4699,7 @@
       "profile": "https://lichess.org/@/moonstone25"
     },
     {
-      "rank": 590,
+      "rank": 588,
       "username": "quantumwrld",
       "games": 20,
       "rating": 2472,
@@ -4723,7 +4707,7 @@
       "profile": "https://lichess.org/@/quantumwrld"
     },
     {
-      "rank": 591,
+      "rank": 589,
       "username": "reylester",
       "games": 20,
       "rating": 1847,
@@ -4731,7 +4715,7 @@
       "profile": "https://lichess.org/@/reylester"
     },
     {
-      "rank": 592,
+      "rank": 590,
       "username": "senukmax",
       "games": 20,
       "rating": 1244,
@@ -4739,7 +4723,7 @@
       "profile": "https://lichess.org/@/senukmax"
     },
     {
-      "rank": 593,
+      "rank": 591,
       "username": "sniperbis6hopx",
       "games": 20,
       "rating": 2756,
@@ -4747,7 +4731,7 @@
       "profile": "https://lichess.org/@/sniperbis6hopx"
     },
     {
-      "rank": 594,
+      "rank": 592,
       "username": "yvbvdrik",
       "games": 20,
       "rating": 1715,
@@ -4755,7 +4739,7 @@
       "profile": "https://lichess.org/@/yvbvdrik"
     },
     {
-      "rank": 595,
+      "rank": 593,
       "username": "avirp",
       "games": 19,
       "rating": 1709,
@@ -4763,7 +4747,7 @@
       "profile": "https://lichess.org/@/avirp"
     },
     {
-      "rank": 596,
+      "rank": 594,
       "username": "balkarov_ruslan",
       "games": 19,
       "rating": 1541,
@@ -4771,7 +4755,15 @@
       "profile": "https://lichess.org/@/balkarov_ruslan"
     },
     {
-      "rank": 597,
+      "rank": 595,
+      "username": "bexruzgm",
+      "games": 19,
+      "rating": 1738,
+      "source": "Team",
+      "profile": "https://lichess.org/@/bexruzgm"
+    },
+    {
+      "rank": 596,
       "username": "bobbi_fiser_222",
       "games": 19,
       "rating": 1463,
@@ -4779,7 +4771,7 @@
       "profile": "https://lichess.org/@/bobbi_fiser_222"
     },
     {
-      "rank": 598,
+      "rank": 597,
       "username": "dakshdj",
       "games": 19,
       "rating": 2100,
@@ -4787,7 +4779,7 @@
       "profile": "https://lichess.org/@/dakshdj"
     },
     {
-      "rank": 599,
+      "rank": 598,
       "username": "gambitomono",
       "games": 19,
       "rating": 2331,
@@ -4795,12 +4787,20 @@
       "profile": "https://lichess.org/@/gambitomono"
     },
     {
-      "rank": 600,
+      "rank": 599,
       "username": "gokufighter16",
       "games": 19,
       "rating": 2204,
       "source": "Team",
       "profile": "https://lichess.org/@/gokufighter16"
+    },
+    {
+      "rank": 600,
+      "username": "hanar13",
+      "games": 19,
+      "rating": 1386,
+      "source": "Team",
+      "profile": "https://lichess.org/@/hanar13"
     },
     {
       "rank": 601,
@@ -5084,14 +5084,6 @@
     },
     {
       "rank": 636,
-      "username": "matveylarichev3",
-      "games": 17,
-      "rating": 1724,
-      "source": "Team",
-      "profile": "https://lichess.org/@/matveylarichev3"
-    },
-    {
-      "rank": 637,
       "username": "mgl11mm22",
       "games": 17,
       "rating": 1737,
@@ -5099,7 +5091,7 @@
       "profile": "https://lichess.org/@/mgl11mm22"
     },
     {
-      "rank": 638,
+      "rank": 637,
       "username": "ogaufi999",
       "games": 17,
       "rating": 1580,
@@ -5107,7 +5099,7 @@
       "profile": "https://lichess.org/@/ogaufi999"
     },
     {
-      "rank": 639,
+      "rank": 638,
       "username": "omega56019",
       "games": 17,
       "rating": 1279,
@@ -5115,7 +5107,7 @@
       "profile": "https://lichess.org/@/omega56019"
     },
     {
-      "rank": 640,
+      "rank": 639,
       "username": "onemorechancegod",
       "games": 17,
       "rating": 2243,
@@ -5123,7 +5115,7 @@
       "profile": "https://lichess.org/@/onemorechancegod"
     },
     {
-      "rank": 641,
+      "rank": 640,
       "username": "phonk678",
       "games": 17,
       "rating": 1104,
@@ -5131,7 +5123,7 @@
       "profile": "https://lichess.org/@/phonk678"
     },
     {
-      "rank": 642,
+      "rank": 641,
       "username": "samarjeetdeshmukh",
       "games": 17,
       "rating": 1728,
@@ -5139,7 +5131,7 @@
       "profile": "https://lichess.org/@/samarjeetdeshmukh"
     },
     {
-      "rank": 643,
+      "rank": 642,
       "username": "silver_2004",
       "games": 17,
       "rating": 1649,
@@ -5147,7 +5139,7 @@
       "profile": "https://lichess.org/@/silver_2004"
     },
     {
-      "rank": 644,
+      "rank": 643,
       "username": "speed_monster0",
       "games": 17,
       "rating": 1986,
@@ -5155,7 +5147,7 @@
       "profile": "https://lichess.org/@/speed_monster0"
     },
     {
-      "rank": 645,
+      "rank": 644,
       "username": "sun_water",
       "games": 17,
       "rating": 2228,
@@ -5163,7 +5155,7 @@
       "profile": "https://lichess.org/@/sun_water"
     },
     {
-      "rank": 646,
+      "rank": 645,
       "username": "thamai",
       "games": 17,
       "rating": 1366,
@@ -5171,7 +5163,7 @@
       "profile": "https://lichess.org/@/thamai"
     },
     {
-      "rank": 647,
+      "rank": 646,
       "username": "xxxmegatronxxx",
       "games": 17,
       "rating": 2342,
@@ -5179,7 +5171,7 @@
       "profile": "https://lichess.org/@/xxxmegatronxxx"
     },
     {
-      "rank": 648,
+      "rank": 647,
       "username": "y2025hedef2500",
       "games": 17,
       "rating": 1796,
@@ -5187,7 +5179,7 @@
       "profile": "https://lichess.org/@/y2025hedef2500"
     },
     {
-      "rank": 649,
+      "rank": 648,
       "username": "advaythemaestro",
       "games": 16,
       "rating": 1388,
@@ -5195,7 +5187,7 @@
       "profile": "https://lichess.org/@/advaythemaestro"
     },
     {
-      "rank": 650,
+      "rank": 649,
       "username": "aralchess",
       "games": 16,
       "rating": 2307,
@@ -5203,7 +5195,7 @@
       "profile": "https://lichess.org/@/aralchess"
     },
     {
-      "rank": 651,
+      "rank": 650,
       "username": "aroi4",
       "games": 16,
       "rating": 933,
@@ -5211,7 +5203,7 @@
       "profile": "https://lichess.org/@/aroi4"
     },
     {
-      "rank": 652,
+      "rank": 651,
       "username": "aruonsogarasu",
       "games": 16,
       "rating": 1315,
@@ -5219,7 +5211,7 @@
       "profile": "https://lichess.org/@/aruonsogarasu"
     },
     {
-      "rank": 653,
+      "rank": 652,
       "username": "atharvvvvvvvvvvvvvvv",
       "games": 16,
       "rating": 1898,
@@ -5227,7 +5219,7 @@
       "profile": "https://lichess.org/@/atharvvvvvvvvvvvvvvv"
     },
     {
-      "rank": 654,
+      "rank": 653,
       "username": "atomic_chess_az",
       "games": 16,
       "rating": 2146,
@@ -5235,7 +5227,7 @@
       "profile": "https://lichess.org/@/atomic_chess_az"
     },
     {
-      "rank": 655,
+      "rank": 654,
       "username": "avengerisback",
       "games": 16,
       "rating": 2093,
@@ -5243,7 +5235,7 @@
       "profile": "https://lichess.org/@/avengerisback"
     },
     {
-      "rank": 656,
+      "rank": 655,
       "username": "bukayosaka52",
       "games": 16,
       "rating": 1590,
@@ -5251,7 +5243,7 @@
       "profile": "https://lichess.org/@/bukayosaka52"
     },
     {
-      "rank": 657,
+      "rank": 656,
       "username": "bulletking76fr",
       "games": 16,
       "rating": 1656,
@@ -5259,7 +5251,7 @@
       "profile": "https://lichess.org/@/bulletking76fr"
     },
     {
-      "rank": 658,
+      "rank": 657,
       "username": "ddd_2502",
       "games": 16,
       "rating": 1807,
@@ -5267,7 +5259,7 @@
       "profile": "https://lichess.org/@/ddd_2502"
     },
     {
-      "rank": 659,
+      "rank": 658,
       "username": "didou16",
       "games": 16,
       "rating": 1712,
@@ -5275,7 +5267,7 @@
       "profile": "https://lichess.org/@/didou16"
     },
     {
-      "rank": 660,
+      "rank": 659,
       "username": "herve66",
       "games": 16,
       "rating": 1391,
@@ -5283,7 +5275,7 @@
       "profile": "https://lichess.org/@/herve66"
     },
     {
-      "rank": 661,
+      "rank": 660,
       "username": "jorgepor8",
       "games": 16,
       "rating": 546,
@@ -5291,7 +5283,7 @@
       "profile": "https://lichess.org/@/jorgepor8"
     },
     {
-      "rank": 662,
+      "rank": 661,
       "username": "joygeo",
       "games": 16,
       "rating": 1467,
@@ -5299,7 +5291,7 @@
       "profile": "https://lichess.org/@/joygeo"
     },
     {
-      "rank": 663,
+      "rank": 662,
       "username": "lightingbishop",
       "games": 16,
       "rating": 2138,
@@ -5307,7 +5299,7 @@
       "profile": "https://lichess.org/@/lightingbishop"
     },
     {
-      "rank": 664,
+      "rank": 663,
       "username": "lukadoncic14",
       "games": 16,
       "rating": 2708,
@@ -5315,7 +5307,7 @@
       "profile": "https://lichess.org/@/lukadoncic14"
     },
     {
-      "rank": 665,
+      "rank": 664,
       "username": "mastermurovi",
       "games": 16,
       "rating": 2282,
@@ -5323,7 +5315,7 @@
       "profile": "https://lichess.org/@/mastermurovi"
     },
     {
-      "rank": 666,
+      "rank": 665,
       "username": "mr-magnus-goalsen11",
       "games": 16,
       "rating": 2472,
@@ -5331,7 +5323,7 @@
       "profile": "https://lichess.org/@/mr-magnus-goalsen11"
     },
     {
-      "rank": 667,
+      "rank": 666,
       "username": "mrnoob00",
       "games": 16,
       "rating": 923,
@@ -5339,7 +5331,7 @@
       "profile": "https://lichess.org/@/mrnoob00"
     },
     {
-      "rank": 668,
+      "rank": 667,
       "username": "thaveesh_damru",
       "games": 16,
       "rating": 1861,
@@ -5347,7 +5339,7 @@
       "profile": "https://lichess.org/@/thaveesh_damru"
     },
     {
-      "rank": 669,
+      "rank": 668,
       "username": "thebestbiker2015",
       "games": 16,
       "rating": 1791,
@@ -5355,7 +5347,7 @@
       "profile": "https://lichess.org/@/thebestbiker2015"
     },
     {
-      "rank": 670,
+      "rank": 669,
       "username": "thilak2021",
       "games": 16,
       "rating": 1701,
@@ -5363,7 +5355,7 @@
       "profile": "https://lichess.org/@/thilak2021"
     },
     {
-      "rank": 671,
+      "rank": 670,
       "username": "vasu_singh5000",
       "games": 16,
       "rating": 2009,
@@ -5371,7 +5363,7 @@
       "profile": "https://lichess.org/@/vasu_singh5000"
     },
     {
-      "rank": 672,
+      "rank": 671,
       "username": "yonjvp",
       "games": 16,
       "rating": 1797,
@@ -5379,7 +5371,7 @@
       "profile": "https://lichess.org/@/yonjvp"
     },
     {
-      "rank": 673,
+      "rank": 672,
       "username": "yoo_crazygamer21",
       "games": 16,
       "rating": 2067,
@@ -5387,7 +5379,7 @@
       "profile": "https://lichess.org/@/yoo_crazygamer21"
     },
     {
-      "rank": 674,
+      "rank": 673,
       "username": "aden10",
       "games": 15,
       "rating": 1333,
@@ -5395,7 +5387,7 @@
       "profile": "https://lichess.org/@/aden10"
     },
     {
-      "rank": 675,
+      "rank": 674,
       "username": "alfilpo",
       "games": 15,
       "rating": 1381,
@@ -5403,7 +5395,7 @@
       "profile": "https://lichess.org/@/alfilpo"
     },
     {
-      "rank": 676,
+      "rank": 675,
       "username": "aryaprataprajput",
       "games": 15,
       "rating": 2240,
@@ -5411,7 +5403,7 @@
       "profile": "https://lichess.org/@/aryaprataprajput"
     },
     {
-      "rank": 677,
+      "rank": 676,
       "username": "averrawyvern",
       "games": 15,
       "rating": 1742,
@@ -5419,7 +5411,7 @@
       "profile": "https://lichess.org/@/averrawyvern"
     },
     {
-      "rank": 678,
+      "rank": 677,
       "username": "capitan_anarchist",
       "games": 15,
       "rating": 2376,
@@ -5427,7 +5419,7 @@
       "profile": "https://lichess.org/@/capitan_anarchist"
     },
     {
-      "rank": 679,
+      "rank": 678,
       "username": "cb_reyansh_sudhagar",
       "games": 15,
       "rating": 1900,
@@ -5435,7 +5427,7 @@
       "profile": "https://lichess.org/@/cb_reyansh_sudhagar"
     },
     {
-      "rank": 680,
+      "rank": 679,
       "username": "ccccrrrrr777777",
       "games": 15,
       "rating": 1951,
@@ -5443,7 +5435,7 @@
       "profile": "https://lichess.org/@/ccccrrrrr777777"
     },
     {
-      "rank": 681,
+      "rank": 680,
       "username": "elmasprodelprofe",
       "games": 15,
       "rating": 2457,
@@ -5451,7 +5443,7 @@
       "profile": "https://lichess.org/@/elmasprodelprofe"
     },
     {
-      "rank": 682,
+      "rank": 681,
       "username": "fedya_kryukov",
       "games": 15,
       "rating": 1150,
@@ -5459,7 +5451,7 @@
       "profile": "https://lichess.org/@/fedya_kryukov"
     },
     {
-      "rank": 683,
+      "rank": 682,
       "username": "fifa_09",
       "games": 15,
       "rating": 2191,
@@ -5467,15 +5459,7 @@
       "profile": "https://lichess.org/@/fifa_09"
     },
     {
-      "rank": 684,
-      "username": "golubchikovstepan",
-      "games": 15,
-      "rating": 1530,
-      "source": "Team",
-      "profile": "https://lichess.org/@/golubchikovstepan"
-    },
-    {
-      "rank": 685,
+      "rank": 683,
       "username": "gordeevfedor",
       "games": 15,
       "rating": 2500,
@@ -5483,7 +5467,7 @@
       "profile": "https://lichess.org/@/gordeevfedor"
     },
     {
-      "rank": 686,
+      "rank": 684,
       "username": "ivory-uwu",
       "games": 15,
       "rating": 1312,
@@ -5491,7 +5475,7 @@
       "profile": "https://lichess.org/@/ivory-uwu"
     },
     {
-      "rank": 687,
+      "rank": 685,
       "username": "koll6",
       "games": 15,
       "rating": 2598,
@@ -5499,7 +5483,7 @@
       "profile": "https://lichess.org/@/koll6"
     },
     {
-      "rank": 688,
+      "rank": 686,
       "username": "mateiul",
       "games": 15,
       "rating": 696,
@@ -5507,7 +5491,7 @@
       "profile": "https://lichess.org/@/mateiul"
     },
     {
-      "rank": 689,
+      "rank": 687,
       "username": "mouh213",
       "games": 15,
       "rating": 1700,
@@ -5515,7 +5499,7 @@
       "profile": "https://lichess.org/@/mouh213"
     },
     {
-      "rank": 690,
+      "rank": 688,
       "username": "nabiyev55",
       "games": 15,
       "rating": 802,
@@ -5523,7 +5507,7 @@
       "profile": "https://lichess.org/@/nabiyev55"
     },
     {
-      "rank": 691,
+      "rank": 689,
       "username": "nonsoisjason",
       "games": 15,
       "rating": 1807,
@@ -5531,7 +5515,7 @@
       "profile": "https://lichess.org/@/nonsoisjason"
     },
     {
-      "rank": 692,
+      "rank": 690,
       "username": "pikachicken",
       "games": 15,
       "rating": 1541,
@@ -5539,7 +5523,7 @@
       "profile": "https://lichess.org/@/pikachicken"
     },
     {
-      "rank": 693,
+      "rank": 691,
       "username": "r_a_y_o_x",
       "games": 15,
       "rating": 1618,
@@ -5547,7 +5531,7 @@
       "profile": "https://lichess.org/@/r_a_y_o_x"
     },
     {
-      "rank": 694,
+      "rank": 692,
       "username": "scruno",
       "games": 15,
       "rating": 1916,
@@ -5555,7 +5539,7 @@
       "profile": "https://lichess.org/@/scruno"
     },
     {
-      "rank": 695,
+      "rank": 693,
       "username": "se_tahk_2011",
       "games": 15,
       "rating": 2068,
@@ -5563,7 +5547,7 @@
       "profile": "https://lichess.org/@/se_tahk_2011"
     },
     {
-      "rank": 696,
+      "rank": 694,
       "username": "shr4v4n",
       "games": 15,
       "rating": 2405,
@@ -5571,7 +5555,7 @@
       "profile": "https://lichess.org/@/shr4v4n"
     },
     {
-      "rank": 697,
+      "rank": 695,
       "username": "threecheckteach",
       "games": 15,
       "rating": 2011,
@@ -5579,7 +5563,7 @@
       "profile": "https://lichess.org/@/threecheckteach"
     },
     {
-      "rank": 698,
+      "rank": 696,
       "username": "vikascricketguy",
       "games": 15,
       "rating": 1911,
@@ -5587,7 +5571,7 @@
       "profile": "https://lichess.org/@/vikascricketguy"
     },
     {
-      "rank": 699,
+      "rank": 697,
       "username": "vip_ossetin",
       "games": 15,
       "rating": 2033,
@@ -5595,7 +5579,7 @@
       "profile": "https://lichess.org/@/vip_ossetin"
     },
     {
-      "rank": 700,
+      "rank": 698,
       "username": "aarushtheking1890",
       "games": 14,
       "rating": 2112,
@@ -5603,7 +5587,7 @@
       "profile": "https://lichess.org/@/aarushtheking1890"
     },
     {
-      "rank": 701,
+      "rank": 699,
       "username": "ahmetziyam",
       "games": 14,
       "rating": 1643,
@@ -5611,7 +5595,7 @@
       "profile": "https://lichess.org/@/ahmetziyam"
     },
     {
-      "rank": 702,
+      "rank": 700,
       "username": "amir_aza_505",
       "games": 14,
       "rating": 1306,
@@ -5619,7 +5603,7 @@
       "profile": "https://lichess.org/@/amir_aza_505"
     },
     {
-      "rank": 703,
+      "rank": 701,
       "username": "bewon2013",
       "games": 14,
       "rating": 1527,
@@ -5627,7 +5611,7 @@
       "profile": "https://lichess.org/@/bewon2013"
     },
     {
-      "rank": 704,
+      "rank": 702,
       "username": "chessbase16_theory",
       "games": 14,
       "rating": 2498,
@@ -5635,7 +5619,7 @@
       "profile": "https://lichess.org/@/chessbase16_theory"
     },
     {
-      "rank": 705,
+      "rank": 703,
       "username": "eagles00033",
       "games": 14,
       "rating": 851,
@@ -5643,7 +5627,7 @@
       "profile": "https://lichess.org/@/eagles00033"
     },
     {
-      "rank": 706,
+      "rank": 704,
       "username": "fc140",
       "games": 14,
       "rating": 1890,
@@ -5651,7 +5635,15 @@
       "profile": "https://lichess.org/@/fc140"
     },
     {
-      "rank": 707,
+      "rank": 705,
+      "username": "golubchikovstepan",
+      "games": 14,
+      "rating": 1530,
+      "source": "Team",
+      "profile": "https://lichess.org/@/golubchikovstepan"
+    },
+    {
+      "rank": 706,
       "username": "harish_mag",
       "games": 14,
       "rating": 1224,
@@ -5659,7 +5651,7 @@
       "profile": "https://lichess.org/@/harish_mag"
     },
     {
-      "rank": 708,
+      "rank": 707,
       "username": "iamgoatofchess",
       "games": 14,
       "rating": 1752,
@@ -5667,7 +5659,7 @@
       "profile": "https://lichess.org/@/iamgoatofchess"
     },
     {
-      "rank": 709,
+      "rank": 708,
       "username": "jsjshwbdbhxoqldh",
       "games": 14,
       "rating": 2550,
@@ -5675,7 +5667,7 @@
       "profile": "https://lichess.org/@/jsjshwbdbhxoqldh"
     },
     {
-      "rank": 710,
+      "rank": 709,
       "username": "kianjamal",
       "games": 14,
       "rating": 1628,
@@ -5683,7 +5675,7 @@
       "profile": "https://lichess.org/@/kianjamal"
     },
     {
-      "rank": 711,
+      "rank": 710,
       "username": "lrgchess26",
       "games": 14,
       "rating": 2291,
@@ -5691,7 +5683,7 @@
       "profile": "https://lichess.org/@/lrgchess26"
     },
     {
-      "rank": 712,
+      "rank": 711,
       "username": "luigi_giordano",
       "games": 14,
       "rating": 1371,
@@ -5699,7 +5691,7 @@
       "profile": "https://lichess.org/@/luigi_giordano"
     },
     {
-      "rank": 713,
+      "rank": 712,
       "username": "manikbadshah",
       "games": 14,
       "rating": 1623,
@@ -5707,7 +5699,7 @@
       "profile": "https://lichess.org/@/manikbadshah"
     },
     {
-      "rank": 714,
+      "rank": 713,
       "username": "matefindermv",
       "games": 14,
       "rating": 2087,
@@ -5715,7 +5707,7 @@
       "profile": "https://lichess.org/@/matefindermv"
     },
     {
-      "rank": 715,
+      "rank": 714,
       "username": "mugiwarchik",
       "games": 14,
       "rating": 2154,
@@ -5723,7 +5715,7 @@
       "profile": "https://lichess.org/@/mugiwarchik"
     },
     {
-      "rank": 716,
+      "rank": 715,
       "username": "nothing09",
       "games": 14,
       "rating": 1954,
@@ -5731,7 +5723,7 @@
       "profile": "https://lichess.org/@/nothing09"
     },
     {
-      "rank": 717,
+      "rank": 716,
       "username": "persian_gulf2794",
       "games": 14,
       "rating": 2397,
@@ -5739,7 +5731,7 @@
       "profile": "https://lichess.org/@/persian_gulf2794"
     },
     {
-      "rank": 718,
+      "rank": 717,
       "username": "proplayer-81",
       "games": 14,
       "rating": 1843,
@@ -5747,7 +5739,7 @@
       "profile": "https://lichess.org/@/proplayer-81"
     },
     {
-      "rank": 719,
+      "rank": 718,
       "username": "ravi_bm",
       "games": 14,
       "rating": 2213,
@@ -5755,7 +5747,7 @@
       "profile": "https://lichess.org/@/ravi_bm"
     },
     {
-      "rank": 720,
+      "rank": 719,
       "username": "resurr3ction",
       "games": 14,
       "rating": 2128,
@@ -5763,7 +5755,7 @@
       "profile": "https://lichess.org/@/resurr3ction"
     },
     {
-      "rank": 721,
+      "rank": 720,
       "username": "riddik_84",
       "games": 14,
       "rating": 1987,
@@ -5771,7 +5763,7 @@
       "profile": "https://lichess.org/@/riddik_84"
     },
     {
-      "rank": 722,
+      "rank": 721,
       "username": "sindaro",
       "games": 14,
       "rating": 2466,
@@ -5779,7 +5771,7 @@
       "profile": "https://lichess.org/@/sindaro"
     },
     {
-      "rank": 723,
+      "rank": 722,
       "username": "vermondd",
       "games": 14,
       "rating": 1306,
@@ -5787,7 +5779,7 @@
       "profile": "https://lichess.org/@/vermondd"
     },
     {
-      "rank": 724,
+      "rank": 723,
       "username": "villdaking",
       "games": 14,
       "rating": 2006,
@@ -5795,7 +5787,7 @@
       "profile": "https://lichess.org/@/villdaking"
     },
     {
-      "rank": 725,
+      "rank": 724,
       "username": "vitorlegalxadrez6",
       "games": 14,
       "rating": 1573,
@@ -5803,7 +5795,7 @@
       "profile": "https://lichess.org/@/vitorlegalxadrez6"
     },
     {
-      "rank": 726,
+      "rank": 725,
       "username": "abduraxmon2018",
       "games": 13,
       "rating": 1746,
@@ -5811,7 +5803,7 @@
       "profile": "https://lichess.org/@/abduraxmon2018"
     },
     {
-      "rank": 727,
+      "rank": 726,
       "username": "absri",
       "games": 13,
       "rating": 788,
@@ -5819,7 +5811,7 @@
       "profile": "https://lichess.org/@/absri"
     },
     {
-      "rank": 728,
+      "rank": 727,
       "username": "athanatius",
       "games": 13,
       "rating": 919,
@@ -5827,7 +5819,7 @@
       "profile": "https://lichess.org/@/athanatius"
     },
     {
-      "rank": 729,
+      "rank": 728,
       "username": "bijeshjisha",
       "games": 13,
       "rating": 1429,
@@ -5835,7 +5827,7 @@
       "profile": "https://lichess.org/@/bijeshjisha"
     },
     {
-      "rank": 730,
+      "rank": 729,
       "username": "capatallasker",
       "games": 13,
       "rating": 1907,
@@ -5843,7 +5835,7 @@
       "profile": "https://lichess.org/@/capatallasker"
     },
     {
-      "rank": 731,
+      "rank": 730,
       "username": "chess_90f",
       "games": 13,
       "rating": 2160,
@@ -5851,7 +5843,7 @@
       "profile": "https://lichess.org/@/chess_90f"
     },
     {
-      "rank": 732,
+      "rank": 731,
       "username": "chessz2809",
       "games": 13,
       "rating": 1592,
@@ -5859,7 +5851,7 @@
       "profile": "https://lichess.org/@/chessz2809"
     },
     {
-      "rank": 733,
+      "rank": 732,
       "username": "danielsalamon",
       "games": 13,
       "rating": 1646,
@@ -5867,7 +5859,7 @@
       "profile": "https://lichess.org/@/danielsalamon"
     },
     {
-      "rank": 734,
+      "rank": 733,
       "username": "dmrc111",
       "games": 13,
       "rating": 1433,
@@ -5875,7 +5867,7 @@
       "profile": "https://lichess.org/@/dmrc111"
     },
     {
-      "rank": 735,
+      "rank": 734,
       "username": "falcon_energy_11",
       "games": 13,
       "rating": 1496,
@@ -5883,7 +5875,7 @@
       "profile": "https://lichess.org/@/falcon_energy_11"
     },
     {
-      "rank": 736,
+      "rank": 735,
       "username": "frixion07",
       "games": 13,
       "rating": 2732,
@@ -5891,7 +5883,7 @@
       "profile": "https://lichess.org/@/frixion07"
     },
     {
-      "rank": 737,
+      "rank": 736,
       "username": "gosha2023",
       "games": 13,
       "rating": 2172,
@@ -5899,7 +5891,7 @@
       "profile": "https://lichess.org/@/gosha2023"
     },
     {
-      "rank": 738,
+      "rank": 737,
       "username": "hamdanyelpichessone",
       "games": 13,
       "rating": 2686,
@@ -5907,7 +5899,7 @@
       "profile": "https://lichess.org/@/hamdanyelpichessone"
     },
     {
-      "rank": 739,
+      "rank": 738,
       "username": "indian_maggie_carlsn",
       "games": 13,
       "rating": 1690,
@@ -5915,7 +5907,7 @@
       "profile": "https://lichess.org/@/indian_maggie_carlsn"
     },
     {
-      "rank": 740,
+      "rank": 739,
       "username": "jairbocas57",
       "games": 13,
       "rating": 1444,
@@ -5923,7 +5915,7 @@
       "profile": "https://lichess.org/@/jairbocas57"
     },
     {
-      "rank": 741,
+      "rank": 740,
       "username": "kindtermite",
       "games": 13,
       "rating": 1591,
@@ -5931,12 +5923,20 @@
       "profile": "https://lichess.org/@/kindtermite"
     },
     {
-      "rank": 742,
+      "rank": 741,
       "username": "law17enforcer1",
       "games": 13,
       "rating": 1977,
       "source": "Team",
       "profile": "https://lichess.org/@/law17enforcer1"
+    },
+    {
+      "rank": 742,
+      "username": "matveylarichev3",
+      "games": 13,
+      "rating": 1724,
+      "source": "Team",
+      "profile": "https://lichess.org/@/matveylarichev3"
     },
     {
       "rank": 743,
@@ -6132,14 +6132,6 @@
     },
     {
       "rank": 767,
-      "username": "ick987",
-      "games": 12,
-      "rating": 2286,
-      "source": "Team",
-      "profile": "https://lichess.org/@/ick987"
-    },
-    {
-      "rank": 768,
       "username": "juandivc",
       "games": 12,
       "rating": 2355,
@@ -6147,7 +6139,7 @@
       "profile": "https://lichess.org/@/juandivc"
     },
     {
-      "rank": 769,
+      "rank": 768,
       "username": "loriilarsa24gati",
       "games": 12,
       "rating": 1326,
@@ -6155,7 +6147,7 @@
       "profile": "https://lichess.org/@/loriilarsa24gati"
     },
     {
-      "rank": 770,
+      "rank": 769,
       "username": "marcmw15",
       "games": 12,
       "rating": 1231,
@@ -6163,7 +6155,7 @@
       "profile": "https://lichess.org/@/marcmw15"
     },
     {
-      "rank": 771,
+      "rank": 770,
       "username": "monnkey12",
       "games": 12,
       "rating": 1468,
@@ -6171,7 +6163,7 @@
       "profile": "https://lichess.org/@/monnkey12"
     },
     {
-      "rank": 772,
+      "rank": 771,
       "username": "mosnitorot",
       "games": 12,
       "rating": 2110,
@@ -6179,7 +6171,7 @@
       "profile": "https://lichess.org/@/mosnitorot"
     },
     {
-      "rank": 773,
+      "rank": 772,
       "username": "muraharii",
       "games": 12,
       "rating": 2197,
@@ -6187,7 +6179,7 @@
       "profile": "https://lichess.org/@/muraharii"
     },
     {
-      "rank": 774,
+      "rank": 773,
       "username": "nanvinaichezhiyan",
       "games": 12,
       "rating": 1043,
@@ -6195,7 +6187,7 @@
       "profile": "https://lichess.org/@/nanvinaichezhiyan"
     },
     {
-      "rank": 775,
+      "rank": 774,
       "username": "newtrek",
       "games": 12,
       "rating": 1093,
@@ -6203,7 +6195,7 @@
       "profile": "https://lichess.org/@/newtrek"
     },
     {
-      "rank": 776,
+      "rank": 775,
       "username": "niebieskalokomotywa",
       "games": 12,
       "rating": 1847,
@@ -6211,7 +6203,7 @@
       "profile": "https://lichess.org/@/niebieskalokomotywa"
     },
     {
-      "rank": 777,
+      "rank": 776,
       "username": "samriddhnellore",
       "games": 12,
       "rating": 1859,
@@ -6219,7 +6211,7 @@
       "profile": "https://lichess.org/@/samriddhnellore"
     },
     {
-      "rank": 778,
+      "rank": 777,
       "username": "shreeyash19",
       "games": 12,
       "rating": 1453,
@@ -6227,7 +6219,7 @@
       "profile": "https://lichess.org/@/shreeyash19"
     },
     {
-      "rank": 779,
+      "rank": 778,
       "username": "shreyasm045",
       "games": 12,
       "rating": 1699,
@@ -6235,7 +6227,7 @@
       "profile": "https://lichess.org/@/shreyasm045"
     },
     {
-      "rank": 780,
+      "rank": 779,
       "username": "sonicisprime2011",
       "games": 12,
       "rating": 1986,
@@ -6243,7 +6235,7 @@
       "profile": "https://lichess.org/@/sonicisprime2011"
     },
     {
-      "rank": 781,
+      "rank": 780,
       "username": "sreedarshknr",
       "games": 12,
       "rating": 1777,
@@ -6251,7 +6243,7 @@
       "profile": "https://lichess.org/@/sreedarshknr"
     },
     {
-      "rank": 782,
+      "rank": 781,
       "username": "vaibhavking1",
       "games": 12,
       "rating": 1704,
@@ -6259,7 +6251,7 @@
       "profile": "https://lichess.org/@/vaibhavking1"
     },
     {
-      "rank": 783,
+      "rank": 782,
       "username": "vi_haa_20",
       "games": 12,
       "rating": 1656,
@@ -6267,7 +6259,7 @@
       "profile": "https://lichess.org/@/vi_haa_20"
     },
     {
-      "rank": 784,
+      "rank": 783,
       "username": "vihaangutt",
       "games": 12,
       "rating": 1691,
@@ -6275,7 +6267,7 @@
       "profile": "https://lichess.org/@/vihaangutt"
     },
     {
-      "rank": 785,
+      "rank": 784,
       "username": "zakhar28",
       "games": 12,
       "rating": 989,
@@ -6283,7 +6275,7 @@
       "profile": "https://lichess.org/@/zakhar28"
     },
     {
-      "rank": 786,
+      "rank": 785,
       "username": "aaron_30122012",
       "games": 11,
       "rating": 2050,
@@ -6291,7 +6283,7 @@
       "profile": "https://lichess.org/@/aaron_30122012"
     },
     {
-      "rank": 787,
+      "rank": 786,
       "username": "abhinavkrishna11",
       "games": 11,
       "rating": 1183,
@@ -6299,7 +6291,7 @@
       "profile": "https://lichess.org/@/abhinavkrishna11"
     },
     {
-      "rank": 788,
+      "rank": 787,
       "username": "abi1i",
       "games": 11,
       "rating": 1478,
@@ -6307,7 +6299,7 @@
       "profile": "https://lichess.org/@/abi1i"
     },
     {
-      "rank": 789,
+      "rank": 788,
       "username": "ananya_sharma5465",
       "games": 11,
       "rating": 2751,
@@ -6315,7 +6307,7 @@
       "profile": "https://lichess.org/@/ananya_sharma5465"
     },
     {
-      "rank": 790,
+      "rank": 789,
       "username": "ansaraf36",
       "games": 11,
       "rating": 2046,
@@ -6323,7 +6315,7 @@
       "profile": "https://lichess.org/@/ansaraf36"
     },
     {
-      "rank": 791,
+      "rank": 790,
       "username": "ardagzydn",
       "games": 11,
       "rating": 1641,
@@ -6331,7 +6323,7 @@
       "profile": "https://lichess.org/@/ardagzydn"
     },
     {
-      "rank": 792,
+      "rank": 791,
       "username": "benchessprowinner",
       "games": 11,
       "rating": 2009,
@@ -6339,7 +6331,7 @@
       "profile": "https://lichess.org/@/benchessprowinner"
     },
     {
-      "rank": 793,
+      "rank": 792,
       "username": "carlson_2013",
       "games": 11,
       "rating": 1192,
@@ -6347,7 +6339,7 @@
       "profile": "https://lichess.org/@/carlson_2013"
     },
     {
-      "rank": 794,
+      "rank": 793,
       "username": "chess_master_017",
       "games": 11,
       "rating": 2035,
@@ -6355,7 +6347,7 @@
       "profile": "https://lichess.org/@/chess_master_017"
     },
     {
-      "rank": 795,
+      "rank": 794,
       "username": "d_normurodov",
       "games": 11,
       "rating": 1663,
@@ -6363,7 +6355,7 @@
       "profile": "https://lichess.org/@/d_normurodov"
     },
     {
-      "rank": 796,
+      "rank": 795,
       "username": "dastyman",
       "games": 11,
       "rating": 947,
@@ -6371,7 +6363,7 @@
       "profile": "https://lichess.org/@/dastyman"
     },
     {
-      "rank": 797,
+      "rank": 796,
       "username": "drgeo_nerd",
       "games": 11,
       "rating": 1909,
@@ -6379,7 +6371,7 @@
       "profile": "https://lichess.org/@/drgeo_nerd"
     },
     {
-      "rank": 798,
+      "rank": 797,
       "username": "el_abayarde",
       "games": 11,
       "rating": 2030,
@@ -6387,7 +6379,7 @@
       "profile": "https://lichess.org/@/el_abayarde"
     },
     {
-      "rank": 799,
+      "rank": 798,
       "username": "endgamezero14",
       "games": 11,
       "rating": 1922,
@@ -6395,7 +6387,7 @@
       "profile": "https://lichess.org/@/endgamezero14"
     },
     {
-      "rank": 800,
+      "rank": 799,
       "username": "gowam",
       "games": 11,
       "rating": 1551,
@@ -6403,7 +6395,7 @@
       "profile": "https://lichess.org/@/gowam"
     },
     {
-      "rank": 801,
+      "rank": 800,
       "username": "h0_sniper_0h",
       "games": 11,
       "rating": 2011,
@@ -6411,15 +6403,7 @@
       "profile": "https://lichess.org/@/h0_sniper_0h"
     },
     {
-      "rank": 802,
-      "username": "hanar13",
-      "games": 11,
-      "rating": 1386,
-      "source": "Team",
-      "profile": "https://lichess.org/@/hanar13"
-    },
-    {
-      "rank": 803,
+      "rank": 801,
       "username": "ismoil17",
       "games": 11,
       "rating": 1276,
@@ -6427,7 +6411,7 @@
       "profile": "https://lichess.org/@/ismoil17"
     },
     {
-      "rank": 804,
+      "rank": 802,
       "username": "lampo4ka4g",
       "games": 11,
       "rating": 2493,
@@ -6435,7 +6419,7 @@
       "profile": "https://lichess.org/@/lampo4ka4g"
     },
     {
-      "rank": 805,
+      "rank": 803,
       "username": "lcg922337203685807",
       "games": 11,
       "rating": 2375,
@@ -6443,7 +6427,7 @@
       "profile": "https://lichess.org/@/lcg922337203685807"
     },
     {
-      "rank": 806,
+      "rank": 804,
       "username": "makar_master",
       "games": 11,
       "rating": 1577,
@@ -6451,7 +6435,7 @@
       "profile": "https://lichess.org/@/makar_master"
     },
     {
-      "rank": 807,
+      "rank": 805,
       "username": "makskoval",
       "games": 11,
       "rating": 2265,
@@ -6459,7 +6443,7 @@
       "profile": "https://lichess.org/@/makskoval"
     },
     {
-      "rank": 808,
+      "rank": 806,
       "username": "marcel273",
       "games": 11,
       "rating": 945,
@@ -6467,7 +6451,7 @@
       "profile": "https://lichess.org/@/marcel273"
     },
     {
-      "rank": 809,
+      "rank": 807,
       "username": "mithransid2016",
       "games": 11,
       "rating": 1665,
@@ -6475,7 +6459,7 @@
       "profile": "https://lichess.org/@/mithransid2016"
     },
     {
-      "rank": 810,
+      "rank": 808,
       "username": "mithreshd",
       "games": 11,
       "rating": 2146,
@@ -6483,7 +6467,7 @@
       "profile": "https://lichess.org/@/mithreshd"
     },
     {
-      "rank": 811,
+      "rank": 809,
       "username": "mr_cagan",
       "games": 11,
       "rating": 1158,
@@ -6491,7 +6475,7 @@
       "profile": "https://lichess.org/@/mr_cagan"
     },
     {
-      "rank": 812,
+      "rank": 810,
       "username": "mr_fan_4_ever",
       "games": 11,
       "rating": 1500,
@@ -6499,7 +6483,7 @@
       "profile": "https://lichess.org/@/mr_fan_4_ever"
     },
     {
-      "rank": 813,
+      "rank": 811,
       "username": "mysterycard121",
       "games": 11,
       "rating": 2381,
@@ -6507,7 +6491,7 @@
       "profile": "https://lichess.org/@/mysterycard121"
     },
     {
-      "rank": 814,
+      "rank": 812,
       "username": "namor_17",
       "games": 11,
       "rating": 2041,
@@ -6515,7 +6499,7 @@
       "profile": "https://lichess.org/@/namor_17"
     },
     {
-      "rank": 815,
+      "rank": 813,
       "username": "nguyennhatkhangcovua",
       "games": 11,
       "rating": 1692,
@@ -6523,7 +6507,7 @@
       "profile": "https://lichess.org/@/nguyennhatkhangcovua"
     },
     {
-      "rank": 816,
+      "rank": 814,
       "username": "niketh_cn",
       "games": 11,
       "rating": 1421,
@@ -6531,7 +6515,7 @@
       "profile": "https://lichess.org/@/niketh_cn"
     },
     {
-      "rank": 817,
+      "rank": 815,
       "username": "nodraws_accepted",
       "games": 11,
       "rating": 2578,
@@ -6539,7 +6523,7 @@
       "profile": "https://lichess.org/@/nodraws_accepted"
     },
     {
-      "rank": 818,
+      "rank": 816,
       "username": "okgugol",
       "games": 11,
       "rating": 1309,
@@ -6547,7 +6531,7 @@
       "profile": "https://lichess.org/@/okgugol"
     },
     {
-      "rank": 819,
+      "rank": 817,
       "username": "rgg78g789agrgqrg",
       "games": 11,
       "rating": 2161,
@@ -6555,7 +6539,7 @@
       "profile": "https://lichess.org/@/rgg78g789agrgqrg"
     },
     {
-      "rank": 820,
+      "rank": 818,
       "username": "romarena",
       "games": 11,
       "rating": 2075,
@@ -6563,7 +6547,7 @@
       "profile": "https://lichess.org/@/romarena"
     },
     {
-      "rank": 821,
+      "rank": 819,
       "username": "sixseventutungsahur",
       "games": 11,
       "rating": 2366,
@@ -6571,7 +6555,7 @@
       "profile": "https://lichess.org/@/sixseventutungsahur"
     },
     {
-      "rank": 822,
+      "rank": 820,
       "username": "success563653578565",
       "games": 11,
       "rating": 2124,
@@ -6579,7 +6563,7 @@
       "profile": "https://lichess.org/@/success563653578565"
     },
     {
-      "rank": 823,
+      "rank": 821,
       "username": "tejask_16",
       "games": 11,
       "rating": 1318,
@@ -6587,7 +6571,7 @@
       "profile": "https://lichess.org/@/tejask_16"
     },
     {
-      "rank": 824,
+      "rank": 822,
       "username": "testcyberchess",
       "games": 11,
       "rating": 1880,
@@ -6595,7 +6579,7 @@
       "profile": "https://lichess.org/@/testcyberchess"
     },
     {
-      "rank": 825,
+      "rank": 823,
       "username": "vikingpride",
       "games": 11,
       "rating": 1823,
@@ -6603,7 +6587,7 @@
       "profile": "https://lichess.org/@/vikingpride"
     },
     {
-      "rank": 826,
+      "rank": 824,
       "username": "wds23",
       "games": 11,
       "rating": 2146,
@@ -6611,7 +6595,7 @@
       "profile": "https://lichess.org/@/wds23"
     },
     {
-      "rank": 827,
+      "rank": 825,
       "username": "csakapuku",
       "games": 11,
       "rating": 919,
@@ -6619,7 +6603,7 @@
       "profile": "https://lichess.org/@/csakapuku"
     },
     {
-      "rank": 828,
+      "rank": 826,
       "username": "aaryansh67",
       "games": 10,
       "rating": 1701,
@@ -6627,7 +6611,7 @@
       "profile": "https://lichess.org/@/aaryansh67"
     },
     {
-      "rank": 829,
+      "rank": 827,
       "username": "adamhazarika06",
       "games": 10,
       "rating": 1456,
@@ -6635,7 +6619,7 @@
       "profile": "https://lichess.org/@/adamhazarika06"
     },
     {
-      "rank": 830,
+      "rank": 828,
       "username": "adhi_arun",
       "games": 10,
       "rating": 1926,
@@ -6643,7 +6627,7 @@
       "profile": "https://lichess.org/@/adhi_arun"
     },
     {
-      "rank": 831,
+      "rank": 829,
       "username": "akm17",
       "games": 10,
       "rating": 471,
@@ -6651,7 +6635,7 @@
       "profile": "https://lichess.org/@/akm17"
     },
     {
-      "rank": 832,
+      "rank": 830,
       "username": "aliiman2017",
       "games": 10,
       "rating": 2270,
@@ -6659,7 +6643,7 @@
       "profile": "https://lichess.org/@/aliiman2017"
     },
     {
-      "rank": 833,
+      "rank": 831,
       "username": "anantha17chess",
       "games": 10,
       "rating": 1878,
@@ -6667,7 +6651,7 @@
       "profile": "https://lichess.org/@/anantha17chess"
     },
     {
-      "rank": 834,
+      "rank": 832,
       "username": "antman_e2-e4",
       "games": 10,
       "rating": 2006,
@@ -6675,7 +6659,7 @@
       "profile": "https://lichess.org/@/antman_e2-e4"
     },
     {
-      "rank": 835,
+      "rank": 833,
       "username": "babi4leo",
       "games": 10,
       "rating": 1379,
@@ -6683,7 +6667,7 @@
       "profile": "https://lichess.org/@/babi4leo"
     },
     {
-      "rank": 836,
+      "rank": 834,
       "username": "babysonic2022",
       "games": 10,
       "rating": 1877,
@@ -6691,7 +6675,7 @@
       "profile": "https://lichess.org/@/babysonic2022"
     },
     {
-      "rank": 837,
+      "rank": 835,
       "username": "ballinlikeantman",
       "games": 10,
       "rating": 2902,
@@ -6699,7 +6683,7 @@
       "profile": "https://lichess.org/@/ballinlikeantman"
     },
     {
-      "rank": 838,
+      "rank": 836,
       "username": "barcelonauzb",
       "games": 10,
       "rating": 1302,
@@ -6707,7 +6691,7 @@
       "profile": "https://lichess.org/@/barcelonauzb"
     },
     {
-      "rank": 839,
+      "rank": 837,
       "username": "cheese40",
       "games": 10,
       "rating": 1648,
@@ -6715,7 +6699,7 @@
       "profile": "https://lichess.org/@/cheese40"
     },
     {
-      "rank": 840,
+      "rank": 838,
       "username": "cycle1",
       "games": 10,
       "rating": 2179,
@@ -6723,7 +6707,7 @@
       "profile": "https://lichess.org/@/cycle1"
     },
     {
-      "rank": 841,
+      "rank": 839,
       "username": "d4c6chess",
       "games": 10,
       "rating": 2064,
@@ -6731,7 +6715,7 @@
       "profile": "https://lichess.org/@/d4c6chess"
     },
     {
-      "rank": 842,
+      "rank": 840,
       "username": "daniil-kaminskii",
       "games": 10,
       "rating": 3106,
@@ -6739,7 +6723,7 @@
       "profile": "https://lichess.org/@/daniil-kaminskii"
     },
     {
-      "rank": 843,
+      "rank": 841,
       "username": "dhruvjaju",
       "games": 10,
       "rating": 1899,
@@ -6747,7 +6731,7 @@
       "profile": "https://lichess.org/@/dhruvjaju"
     },
     {
-      "rank": 844,
+      "rank": 842,
       "username": "fabiodiego",
       "games": 10,
       "rating": 1176,
@@ -6755,7 +6739,7 @@
       "profile": "https://lichess.org/@/fabiodiego"
     },
     {
-      "rank": 845,
+      "rank": 843,
       "username": "fide123chess",
       "games": 10,
       "rating": 1921,
@@ -6763,7 +6747,7 @@
       "profile": "https://lichess.org/@/fide123chess"
     },
     {
-      "rank": 846,
+      "rank": 844,
       "username": "gigabytee1214",
       "games": 10,
       "rating": 1720,
@@ -6771,12 +6755,28 @@
       "profile": "https://lichess.org/@/gigabytee1214"
     },
     {
-      "rank": 847,
+      "rank": 845,
       "username": "gunx4",
       "games": 10,
       "rating": 2260,
       "source": "Team",
       "profile": "https://lichess.org/@/gunx4"
+    },
+    {
+      "rank": 846,
+      "username": "ick987",
+      "games": 10,
+      "rating": 2286,
+      "source": "Team",
+      "profile": "https://lichess.org/@/ick987"
+    },
+    {
+      "rank": 847,
+      "username": "juan_gto07",
+      "games": 10,
+      "rating": 1913,
+      "source": "Team",
+      "profile": "https://lichess.org/@/juan_gto07"
     },
     {
       "rank": 848,
@@ -7132,6 +7132,14 @@
     },
     {
       "rank": 892,
+      "username": "lamasterchess202",
+      "games": 9,
+      "rating": 2091,
+      "source": "Team",
+      "profile": "https://lichess.org/@/lamasterchess202"
+    },
+    {
+      "rank": 893,
       "username": "lambach2010",
       "games": 9,
       "rating": 1402,
@@ -7139,7 +7147,7 @@
       "profile": "https://lichess.org/@/lambach2010"
     },
     {
-      "rank": 893,
+      "rank": 894,
       "username": "leoshh",
       "games": 9,
       "rating": 2100,
@@ -7147,7 +7155,7 @@
       "profile": "https://lichess.org/@/leoshh"
     },
     {
-      "rank": 894,
+      "rank": 895,
       "username": "marco_vanbasten82",
       "games": 9,
       "rating": 2030,
@@ -7155,7 +7163,7 @@
       "profile": "https://lichess.org/@/marco_vanbasten82"
     },
     {
-      "rank": 895,
+      "rank": 896,
       "username": "medveto",
       "games": 9,
       "rating": 1890,
@@ -7163,7 +7171,7 @@
       "profile": "https://lichess.org/@/medveto"
     },
     {
-      "rank": 896,
+      "rank": 897,
       "username": "methwin2018",
       "games": 9,
       "rating": 1675,
@@ -7171,7 +7179,7 @@
       "profile": "https://lichess.org/@/methwin2018"
     },
     {
-      "rank": 897,
+      "rank": 898,
       "username": "miguelrayo",
       "games": 9,
       "rating": 2318,
@@ -7179,7 +7187,7 @@
       "profile": "https://lichess.org/@/miguelrayo"
     },
     {
-      "rank": 898,
+      "rank": 899,
       "username": "mynameisvendetta",
       "games": 9,
       "rating": 2019,
@@ -7187,7 +7195,7 @@
       "profile": "https://lichess.org/@/mynameisvendetta"
     },
     {
-      "rank": 899,
+      "rank": 900,
       "username": "orzeszek2017",
       "games": 9,
       "rating": 1613,
@@ -7195,7 +7203,7 @@
       "profile": "https://lichess.org/@/orzeszek2017"
     },
     {
-      "rank": 900,
+      "rank": 901,
       "username": "patagonia35",
       "games": 9,
       "rating": 1500,
@@ -7203,7 +7211,7 @@
       "profile": "https://lichess.org/@/patagonia35"
     },
     {
-      "rank": 901,
+      "rank": 902,
       "username": "piojoseph",
       "games": 9,
       "rating": 1390,
@@ -7211,7 +7219,7 @@
       "profile": "https://lichess.org/@/piojoseph"
     },
     {
-      "rank": 902,
+      "rank": 903,
       "username": "pratish_29",
       "games": 9,
       "rating": 2322,
@@ -7219,7 +7227,7 @@
       "profile": "https://lichess.org/@/pratish_29"
     },
     {
-      "rank": 903,
+      "rank": 904,
       "username": "psarikhani92",
       "games": 9,
       "rating": 1780,
@@ -7227,7 +7235,7 @@
       "profile": "https://lichess.org/@/psarikhani92"
     },
     {
-      "rank": 904,
+      "rank": 905,
       "username": "raiterm",
       "games": 9,
       "rating": 1335,
@@ -7235,7 +7243,7 @@
       "profile": "https://lichess.org/@/raiterm"
     },
     {
-      "rank": 905,
+      "rank": 906,
       "username": "ramonalcon",
       "games": 9,
       "rating": 2353,
@@ -7243,7 +7251,7 @@
       "profile": "https://lichess.org/@/ramonalcon"
     },
     {
-      "rank": 906,
+      "rank": 907,
       "username": "russian_fighter_457",
       "games": 9,
       "rating": 1755,
@@ -7251,7 +7259,7 @@
       "profile": "https://lichess.org/@/russian_fighter_457"
     },
     {
-      "rank": 907,
+      "rank": 908,
       "username": "samkov_gleb_omg",
       "games": 9,
       "rating": 2273,
@@ -7259,7 +7267,7 @@
       "profile": "https://lichess.org/@/samkov_gleb_omg"
     },
     {
-      "rank": 908,
+      "rank": 909,
       "username": "sashamorozov",
       "games": 9,
       "rating": 1681,
@@ -7267,7 +7275,7 @@
       "profile": "https://lichess.org/@/sashamorozov"
     },
     {
-      "rank": 909,
+      "rank": 910,
       "username": "sashauchimata2017",
       "games": 9,
       "rating": 1742,
@@ -7275,7 +7283,7 @@
       "profile": "https://lichess.org/@/sashauchimata2017"
     },
     {
-      "rank": 910,
+      "rank": 911,
       "username": "shyamchess_2015",
       "games": 9,
       "rating": 1349,
@@ -7283,7 +7291,7 @@
       "profile": "https://lichess.org/@/shyamchess_2015"
     },
     {
-      "rank": 911,
+      "rank": 912,
       "username": "sidmakara",
       "games": 9,
       "rating": 2086,
@@ -7291,7 +7299,7 @@
       "profile": "https://lichess.org/@/sidmakara"
     },
     {
-      "rank": 912,
+      "rank": 913,
       "username": "stockyinsect",
       "games": 9,
       "rating": 1696,
@@ -7299,7 +7307,7 @@
       "profile": "https://lichess.org/@/stockyinsect"
     },
     {
-      "rank": 913,
+      "rank": 914,
       "username": "theopeningcreator123",
       "games": 9,
       "rating": 2077,
@@ -7307,7 +7315,7 @@
       "profile": "https://lichess.org/@/theopeningcreator123"
     },
     {
-      "rank": 914,
+      "rank": 915,
       "username": "vedhas3004",
       "games": 9,
       "rating": 1437,
@@ -7315,7 +7323,7 @@
       "profile": "https://lichess.org/@/vedhas3004"
     },
     {
-      "rank": 915,
+      "rank": 916,
       "username": "viaanpedamallu",
       "games": 9,
       "rating": 1887,
@@ -7323,7 +7331,7 @@
       "profile": "https://lichess.org/@/viaanpedamallu"
     },
     {
-      "rank": 916,
+      "rank": 917,
       "username": "winnervision_2017",
       "games": 9,
       "rating": 1636,
@@ -7331,7 +7339,7 @@
       "profile": "https://lichess.org/@/winnervision_2017"
     },
     {
-      "rank": 917,
+      "rank": 918,
       "username": "zahar_proklov",
       "games": 9,
       "rating": 1324,
@@ -7339,7 +7347,7 @@
       "profile": "https://lichess.org/@/zahar_proklov"
     },
     {
-      "rank": 918,
+      "rank": 919,
       "username": "zmeja666",
       "games": 9,
       "rating": 2137,
@@ -7347,7 +7355,7 @@
       "profile": "https://lichess.org/@/zmeja666"
     },
     {
-      "rank": 919,
+      "rank": 920,
       "username": "zugzwangjoe",
       "games": 9,
       "rating": 1831,
@@ -7355,7 +7363,7 @@
       "profile": "https://lichess.org/@/zugzwangjoe"
     },
     {
-      "rank": 920,
+      "rank": 921,
       "username": "aadhavan_shanmugam",
       "games": 8,
       "rating": 1703,
@@ -7363,7 +7371,7 @@
       "profile": "https://lichess.org/@/aadhavan_shanmugam"
     },
     {
-      "rank": 921,
+      "rank": 922,
       "username": "aadithyansdaradhya",
       "games": 8,
       "rating": 1826,
@@ -7371,7 +7379,7 @@
       "profile": "https://lichess.org/@/aadithyansdaradhya"
     },
     {
-      "rank": 922,
+      "rank": 923,
       "username": "abd_allah_7",
       "games": 8,
       "rating": 2043,
@@ -7379,7 +7387,7 @@
       "profile": "https://lichess.org/@/abd_allah_7"
     },
     {
-      "rank": 923,
+      "rank": 924,
       "username": "aleena01",
       "games": 8,
       "rating": 1415,
@@ -7387,7 +7395,7 @@
       "profile": "https://lichess.org/@/aleena01"
     },
     {
-      "rank": 924,
+      "rank": 925,
       "username": "alex_kratovich",
       "games": 8,
       "rating": 740,
@@ -7395,7 +7403,7 @@
       "profile": "https://lichess.org/@/alex_kratovich"
     },
     {
-      "rank": 925,
+      "rank": 926,
       "username": "alexandrk2014",
       "games": 8,
       "rating": 1566,
@@ -7403,7 +7411,7 @@
       "profile": "https://lichess.org/@/alexandrk2014"
     },
     {
-      "rank": 926,
+      "rank": 927,
       "username": "aymanoof128",
       "games": 8,
       "rating": 1620,
@@ -7411,7 +7419,7 @@
       "profile": "https://lichess.org/@/aymanoof128"
     },
     {
-      "rank": 927,
+      "rank": 928,
       "username": "b_l_ma",
       "games": 8,
       "rating": 1061,
@@ -7419,7 +7427,7 @@
       "profile": "https://lichess.org/@/b_l_ma"
     },
     {
-      "rank": 928,
+      "rank": 929,
       "username": "babikyankaro",
       "games": 8,
       "rating": 1723,
@@ -7427,7 +7435,7 @@
       "profile": "https://lichess.org/@/babikyankaro"
     },
     {
-      "rank": 929,
+      "rank": 930,
       "username": "bora_felix_2018",
       "games": 8,
       "rating": 654,
@@ -7435,7 +7443,7 @@
       "profile": "https://lichess.org/@/bora_felix_2018"
     },
     {
-      "rank": 930,
+      "rank": 931,
       "username": "daniil2250",
       "games": 8,
       "rating": 2567,
@@ -7443,7 +7451,7 @@
       "profile": "https://lichess.org/@/daniil2250"
     },
     {
-      "rank": 931,
+      "rank": 932,
       "username": "edvardfah2",
       "games": 8,
       "rating": 2178,
@@ -7451,7 +7459,7 @@
       "profile": "https://lichess.org/@/edvardfah2"
     },
     {
-      "rank": 932,
+      "rank": 933,
       "username": "faboo291013",
       "games": 8,
       "rating": 1161,
@@ -7459,7 +7467,7 @@
       "profile": "https://lichess.org/@/faboo291013"
     },
     {
-      "rank": 933,
+      "rank": 934,
       "username": "ghaidiing",
       "games": 8,
       "rating": 2093,
@@ -7467,7 +7475,7 @@
       "profile": "https://lichess.org/@/ghaidiing"
     },
     {
-      "rank": 934,
+      "rank": 935,
       "username": "hamzademir5555",
       "games": 8,
       "rating": 1448,
@@ -7475,7 +7483,7 @@
       "profile": "https://lichess.org/@/hamzademir5555"
     },
     {
-      "rank": 935,
+      "rank": 936,
       "username": "hulka416",
       "games": 8,
       "rating": 1952,
@@ -7483,7 +7491,7 @@
       "profile": "https://lichess.org/@/hulka416"
     },
     {
-      "rank": 936,
+      "rank": 937,
       "username": "hythmbdwyywsfasmaylb",
       "games": 8,
       "rating": 1650,
@@ -7491,7 +7499,7 @@
       "profile": "https://lichess.org/@/hythmbdwyywsfasmaylb"
     },
     {
-      "rank": 937,
+      "rank": 938,
       "username": "ironman-m",
       "games": 8,
       "rating": 1858,
@@ -7499,7 +7507,7 @@
       "profile": "https://lichess.org/@/ironman-m"
     },
     {
-      "rank": 938,
+      "rank": 939,
       "username": "jasieniek2016",
       "games": 8,
       "rating": 2499,
@@ -7507,7 +7515,7 @@
       "profile": "https://lichess.org/@/jasieniek2016"
     },
     {
-      "rank": 939,
+      "rank": 940,
       "username": "jesusvare",
       "games": 8,
       "rating": 1982,
@@ -7515,7 +7523,7 @@
       "profile": "https://lichess.org/@/jesusvare"
     },
     {
-      "rank": 940,
+      "rank": 941,
       "username": "johannancosmic64",
       "games": 8,
       "rating": 1102,
@@ -7523,7 +7531,7 @@
       "profile": "https://lichess.org/@/johannancosmic64"
     },
     {
-      "rank": 941,
+      "rank": 942,
       "username": "jozingboy123",
       "games": 8,
       "rating": 2129,
@@ -7531,7 +7539,7 @@
       "profile": "https://lichess.org/@/jozingboy123"
     },
     {
-      "rank": 942,
+      "rank": 943,
       "username": "judebellingham67",
       "games": 8,
       "rating": 1601,
@@ -7539,7 +7547,7 @@
       "profile": "https://lichess.org/@/judebellingham67"
     },
     {
-      "rank": 943,
+      "rank": 944,
       "username": "kiangupta2015",
       "games": 8,
       "rating": 1389,
@@ -7547,7 +7555,7 @@
       "profile": "https://lichess.org/@/kiangupta2015"
     },
     {
-      "rank": 944,
+      "rank": 945,
       "username": "kostik2811",
       "games": 8,
       "rating": 2230,
@@ -7555,7 +7563,7 @@
       "profile": "https://lichess.org/@/kostik2811"
     },
     {
-      "rank": 945,
+      "rank": 946,
       "username": "lamagia007",
       "games": 8,
       "rating": 2229,
@@ -7563,7 +7571,7 @@
       "profile": "https://lichess.org/@/lamagia007"
     },
     {
-      "rank": 946,
+      "rank": 947,
       "username": "mago_del_tiempo",
       "games": 8,
       "rating": 1068,
@@ -7571,7 +7579,7 @@
       "profile": "https://lichess.org/@/mago_del_tiempo"
     },
     {
-      "rank": 947,
+      "rank": 948,
       "username": "minhhandsom",
       "games": 8,
       "rating": 1126,
@@ -7579,7 +7587,7 @@
       "profile": "https://lichess.org/@/minhhandsom"
     },
     {
-      "rank": 948,
+      "rank": 949,
       "username": "muratura",
       "games": 8,
       "rating": 1857,
@@ -7587,7 +7595,7 @@
       "profile": "https://lichess.org/@/muratura"
     },
     {
-      "rank": 949,
+      "rank": 950,
       "username": "myamma23",
       "games": 8,
       "rating": 2403,
@@ -7595,7 +7603,7 @@
       "profile": "https://lichess.org/@/myamma23"
     },
     {
-      "rank": 950,
+      "rank": 951,
       "username": "nik_mehr",
       "games": 8,
       "rating": 1152,
@@ -7603,7 +7611,7 @@
       "profile": "https://lichess.org/@/nik_mehr"
     },
     {
-      "rank": 951,
+      "rank": 952,
       "username": "oluwapelumi_emmanuel",
       "games": 8,
       "rating": 1850,
@@ -7611,7 +7619,7 @@
       "profile": "https://lichess.org/@/oluwapelumi_emmanuel"
     },
     {
-      "rank": 952,
+      "rank": 953,
       "username": "piotr02",
       "games": 8,
       "rating": 1365,
@@ -7619,7 +7627,7 @@
       "profile": "https://lichess.org/@/piotr02"
     },
     {
-      "rank": 953,
+      "rank": 954,
       "username": "ra_jose",
       "games": 8,
       "rating": 1878,
@@ -7627,7 +7635,7 @@
       "profile": "https://lichess.org/@/ra_jose"
     },
     {
-      "rank": 954,
+      "rank": 955,
       "username": "rivanp1712",
       "games": 8,
       "rating": 1665,
@@ -7635,7 +7643,7 @@
       "profile": "https://lichess.org/@/rivanp1712"
     },
     {
-      "rank": 955,
+      "rank": 956,
       "username": "rocket2026",
       "games": 8,
       "rating": 2620,
@@ -7643,7 +7651,7 @@
       "profile": "https://lichess.org/@/rocket2026"
     },
     {
-      "rank": 956,
+      "rank": 957,
       "username": "romoxosch",
       "games": 8,
       "rating": 1941,
@@ -7651,7 +7659,7 @@
       "profile": "https://lichess.org/@/romoxosch"
     },
     {
-      "rank": 957,
+      "rank": 958,
       "username": "sarvansha",
       "games": 8,
       "rating": 898,
@@ -7659,7 +7667,7 @@
       "profile": "https://lichess.org/@/sarvansha"
     },
     {
-      "rank": 958,
+      "rank": 959,
       "username": "saveliev-aa",
       "games": 8,
       "rating": 2013,
@@ -7667,7 +7675,7 @@
       "profile": "https://lichess.org/@/saveliev-aa"
     },
     {
-      "rank": 959,
+      "rank": 960,
       "username": "shadow-hhlits",
       "games": 8,
       "rating": 1367,
@@ -7675,7 +7683,7 @@
       "profile": "https://lichess.org/@/shadow-hhlits"
     },
     {
-      "rank": 960,
+      "rank": 961,
       "username": "shamueldani01",
       "games": 8,
       "rating": 1656,
@@ -7683,7 +7691,7 @@
       "profile": "https://lichess.org/@/shamueldani01"
     },
     {
-      "rank": 961,
+      "rank": 962,
       "username": "sonaisaha_2013",
       "games": 8,
       "rating": 1957,
@@ -7691,7 +7699,7 @@
       "profile": "https://lichess.org/@/sonaisaha_2013"
     },
     {
-      "rank": 962,
+      "rank": 963,
       "username": "srikrishna2014",
       "games": 8,
       "rating": 1802,
@@ -7699,7 +7707,7 @@
       "profile": "https://lichess.org/@/srikrishna2014"
     },
     {
-      "rank": 963,
+      "rank": 964,
       "username": "supernight16",
       "games": 8,
       "rating": 1908,
@@ -7707,7 +7715,7 @@
       "profile": "https://lichess.org/@/supernight16"
     },
     {
-      "rank": 964,
+      "rank": 965,
       "username": "tacticalx",
       "games": 8,
       "rating": 1980,
@@ -7715,7 +7723,7 @@
       "profile": "https://lichess.org/@/tacticalx"
     },
     {
-      "rank": 965,
+      "rank": 966,
       "username": "the_red_revenge",
       "games": 8,
       "rating": 2182,
@@ -7723,7 +7731,7 @@
       "profile": "https://lichess.org/@/the_red_revenge"
     },
     {
-      "rank": 966,
+      "rank": 967,
       "username": "theslayingplayer7",
       "games": 8,
       "rating": 2321,
@@ -7731,7 +7739,7 @@
       "profile": "https://lichess.org/@/theslayingplayer7"
     },
     {
-      "rank": 967,
+      "rank": 968,
       "username": "trixie1",
       "games": 8,
       "rating": 1087,
@@ -7739,7 +7747,7 @@
       "profile": "https://lichess.org/@/trixie1"
     },
     {
-      "rank": 968,
+      "rank": 969,
       "username": "trtbd102",
       "games": 8,
       "rating": 1326,
@@ -7747,7 +7755,7 @@
       "profile": "https://lichess.org/@/trtbd102"
     },
     {
-      "rank": 969,
+      "rank": 970,
       "username": "warriorknight2012",
       "games": 8,
       "rating": 2284,
@@ -7755,7 +7763,7 @@
       "profile": "https://lichess.org/@/warriorknight2012"
     },
     {
-      "rank": 970,
+      "rank": 971,
       "username": "zib1di",
       "games": 8,
       "rating": 1928,
@@ -7763,7 +7771,7 @@
       "profile": "https://lichess.org/@/zib1di"
     },
     {
-      "rank": 971,
+      "rank": 972,
       "username": "a-r-c-h-a-n-g-e-l",
       "games": 7,
       "rating": 2408,
@@ -7771,7 +7779,7 @@
       "profile": "https://lichess.org/@/a-r-c-h-a-n-g-e-l"
     },
     {
-      "rank": 972,
+      "rank": 973,
       "username": "aadithirumal45",
       "games": 7,
       "rating": 1975,
@@ -7779,7 +7787,7 @@
       "profile": "https://lichess.org/@/aadithirumal45"
     },
     {
-      "rank": 973,
+      "rank": 974,
       "username": "aguantenlospelados",
       "games": 7,
       "rating": 2517,
@@ -7787,7 +7795,7 @@
       "profile": "https://lichess.org/@/aguantenlospelados"
     },
     {
-      "rank": 974,
+      "rank": 975,
       "username": "alllalex",
       "games": 7,
       "rating": 1243,
@@ -7795,7 +7803,7 @@
       "profile": "https://lichess.org/@/alllalex"
     },
     {
-      "rank": 975,
+      "rank": 976,
       "username": "and123r_8",
       "games": 7,
       "rating": 2041,
@@ -7803,7 +7811,7 @@
       "profile": "https://lichess.org/@/and123r_8"
     },
     {
-      "rank": 976,
+      "rank": 977,
       "username": "ayush2511",
       "games": 7,
       "rating": 1728,
@@ -7811,7 +7819,7 @@
       "profile": "https://lichess.org/@/ayush2511"
     },
     {
-      "rank": 977,
+      "rank": 978,
       "username": "basyaar",
       "games": 7,
       "rating": 1384,
@@ -7819,7 +7827,7 @@
       "profile": "https://lichess.org/@/basyaar"
     },
     {
-      "rank": 978,
+      "rank": 979,
       "username": "bingo2345",
       "games": 7,
       "rating": 1115,
@@ -7827,7 +7835,7 @@
       "profile": "https://lichess.org/@/bingo2345"
     },
     {
-      "rank": 979,
+      "rank": 980,
       "username": "brandom2016",
       "games": 7,
       "rating": 1814,
@@ -7835,7 +7843,7 @@
       "profile": "https://lichess.org/@/brandom2016"
     },
     {
-      "rank": 980,
+      "rank": 981,
       "username": "chessis12",
       "games": 7,
       "rating": 2259,
@@ -7843,7 +7851,7 @@
       "profile": "https://lichess.org/@/chessis12"
     },
     {
-      "rank": 981,
+      "rank": 982,
       "username": "cristiano_ronaldo7cr",
       "games": 7,
       "rating": 1871,
@@ -7851,7 +7859,7 @@
       "profile": "https://lichess.org/@/cristiano_ronaldo7cr"
     },
     {
-      "rank": 982,
+      "rank": 983,
       "username": "darkfire2511",
       "games": 7,
       "rating": 1485,
@@ -7859,7 +7867,7 @@
       "profile": "https://lichess.org/@/darkfire2511"
     },
     {
-      "rank": 983,
+      "rank": 984,
       "username": "e4-no-g4-yes",
       "games": 7,
       "rating": 2062,
@@ -7867,7 +7875,7 @@
       "profile": "https://lichess.org/@/e4-no-g4-yes"
     },
     {
-      "rank": 984,
+      "rank": 985,
       "username": "erdenozdemir67",
       "games": 7,
       "rating": 2691,
@@ -7875,7 +7883,7 @@
       "profile": "https://lichess.org/@/erdenozdemir67"
     },
     {
-      "rank": 985,
+      "rank": 986,
       "username": "evansjershan_31",
       "games": 7,
       "rating": 1477,
@@ -7883,7 +7891,7 @@
       "profile": "https://lichess.org/@/evansjershan_31"
     },
     {
-      "rank": 986,
+      "rank": 987,
       "username": "fallingformyking",
       "games": 7,
       "rating": 1288,
@@ -7891,7 +7899,7 @@
       "profile": "https://lichess.org/@/fallingformyking"
     },
     {
-      "rank": 987,
+      "rank": 988,
       "username": "fromjuniortomaster",
       "games": 7,
       "rating": 2251,
@@ -7899,7 +7907,7 @@
       "profile": "https://lichess.org/@/fromjuniortomaster"
     },
     {
-      "rank": 988,
+      "rank": 989,
       "username": "gaarya",
       "games": 7,
       "rating": 955,
@@ -7907,7 +7915,7 @@
       "profile": "https://lichess.org/@/gaarya"
     },
     {
-      "rank": 989,
+      "rank": 990,
       "username": "hari19122013",
       "games": 7,
       "rating": 1877,
@@ -7915,7 +7923,7 @@
       "profile": "https://lichess.org/@/hari19122013"
     },
     {
-      "rank": 990,
+      "rank": 991,
       "username": "hemakshi2025",
       "games": 7,
       "rating": 1611,
@@ -7923,7 +7931,7 @@
       "profile": "https://lichess.org/@/hemakshi2025"
     },
     {
-      "rank": 991,
+      "rank": 992,
       "username": "ismayil0504201",
       "games": 7,
       "rating": 1709,
@@ -7931,7 +7939,7 @@
       "profile": "https://lichess.org/@/ismayil0504201"
     },
     {
-      "rank": 992,
+      "rank": 993,
       "username": "itsmeniranjan1",
       "games": 7,
       "rating": 2403,
@@ -7939,7 +7947,7 @@
       "profile": "https://lichess.org/@/itsmeniranjan1"
     },
     {
-      "rank": 993,
+      "rank": 994,
       "username": "jakisch",
       "games": 7,
       "rating": 1625,
@@ -7947,7 +7955,7 @@
       "profile": "https://lichess.org/@/jakisch"
     },
     {
-      "rank": 994,
+      "rank": 995,
       "username": "jiwuna",
       "games": 7,
       "rating": 2956,
@@ -7955,7 +7963,7 @@
       "profile": "https://lichess.org/@/jiwuna"
     },
     {
-      "rank": 995,
+      "rank": 996,
       "username": "jogr17",
       "games": 7,
       "rating": 1284,
@@ -7963,7 +7971,7 @@
       "profile": "https://lichess.org/@/jogr17"
     },
     {
-      "rank": 996,
+      "rank": 997,
       "username": "jp-21-soccer",
       "games": 7,
       "rating": 1686,
@@ -7971,7 +7979,7 @@
       "profile": "https://lichess.org/@/jp-21-soccer"
     },
     {
-      "rank": 997,
+      "rank": 998,
       "username": "kenann12",
       "games": 7,
       "rating": 1505,
@@ -7979,7 +7987,7 @@
       "profile": "https://lichess.org/@/kenann12"
     },
     {
-      "rank": 998,
+      "rank": 999,
       "username": "kenn221",
       "games": 7,
       "rating": 1349,
@@ -7987,20 +7995,12 @@
       "profile": "https://lichess.org/@/kenn221"
     },
     {
-      "rank": 999,
+      "rank": 1000,
       "username": "khalilrgv",
       "games": 7,
       "rating": 1266,
       "source": "Team",
       "profile": "https://lichess.org/@/khalilrgv"
-    },
-    {
-      "rank": 1000,
-      "username": "krithika2026",
-      "games": 7,
-      "rating": 1065,
-      "source": "Team",
-      "profile": "https://lichess.org/@/krithika2026"
     }
   ]
 }

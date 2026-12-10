@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:17:50.285718+00:00",
+  "updated_at": "2026-12-10T06:27:52.145224+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -68,19 +68,19 @@
     },
     {
       "rank": 9,
+      "username": "andipeak",
+      "games": 687,
+      "rating": 2528,
+      "source": "Team",
+      "profile": "https://lichess.org/@/andipeak"
+    },
+    {
+      "rank": 10,
       "username": "tacticalchipmunk",
       "games": 671,
       "rating": 2004,
       "source": "Team",
       "profile": "https://lichess.org/@/tacticalchipmunk"
-    },
-    {
-      "rank": 10,
-      "username": "andipeak",
-      "games": 658,
-      "rating": 2528,
-      "source": "Team",
-      "profile": "https://lichess.org/@/andipeak"
     },
     {
       "rank": 11,
@@ -380,14 +380,6 @@
     },
     {
       "rank": 48,
-      "username": "satvik20125",
-      "games": 207,
-      "rating": 1508,
-      "source": "Team",
-      "profile": "https://lichess.org/@/satvik20125"
-    },
-    {
-      "rank": 49,
       "username": "checkmateking711",
       "games": 203,
       "rating": 1703,
@@ -395,7 +387,7 @@
       "profile": "https://lichess.org/@/checkmateking711"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "username": "zerkout",
       "games": 203,
       "rating": 2311,
@@ -403,7 +395,7 @@
       "profile": "https://lichess.org/@/zerkout"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "username": "s63-eperformance",
       "games": 190,
       "rating": 2349,
@@ -411,7 +403,7 @@
       "profile": "https://lichess.org/@/s63-eperformance"
     },
     {
-      "rank": 52,
+      "rank": 51,
       "username": "dheodityasinh_raol",
       "games": 180,
       "rating": 1361,
@@ -419,7 +411,7 @@
       "profile": "https://lichess.org/@/dheodityasinh_raol"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "username": "youtube_chesspion96",
       "games": 179,
       "rating": 2618,
@@ -427,7 +419,7 @@
       "profile": "https://lichess.org/@/youtube_chesspion96"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "username": "chempacho",
       "games": 174,
       "rating": 1359,
@@ -435,12 +427,20 @@
       "profile": "https://lichess.org/@/chempacho"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "username": "hartjearthur",
       "games": 174,
       "rating": 1583,
       "source": "Team",
       "profile": "https://lichess.org/@/hartjearthur"
+    },
+    {
+      "rank": 55,
+      "username": "satvik20125",
+      "games": 174,
+      "rating": 1508,
+      "source": "Team",
+      "profile": "https://lichess.org/@/satvik20125"
     },
     {
       "rank": 56,
@@ -1860,6 +1860,14 @@
     },
     {
       "rank": 233,
+      "username": "ritwinsathish",
+      "games": 25,
+      "rating": 1563,
+      "source": "Team",
+      "profile": "https://lichess.org/@/ritwinsathish"
+    },
+    {
+      "rank": 234,
       "username": "xauratitanx",
       "games": 25,
       "rating": 1611,
@@ -1867,20 +1875,12 @@
       "profile": "https://lichess.org/@/xauratitanx"
     },
     {
-      "rank": 234,
+      "rank": 235,
       "username": "gari-2017",
       "games": 24,
       "rating": 1494,
       "source": "Team",
       "profile": "https://lichess.org/@/gari-2017"
-    },
-    {
-      "rank": 235,
-      "username": "ritwinsathish",
-      "games": 24,
-      "rating": 1563,
-      "source": "Team",
-      "profile": "https://lichess.org/@/ritwinsathish"
     },
     {
       "rank": 236,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:47:22.879636+00:00",
+  "updated_at": "2026-12-17T06:57:24.274752+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -13,7 +13,7 @@
     {
       "rank": 2,
       "username": "vertel",
-      "games": 964,
+      "games": 956,
       "rating": 2033,
       "source": "Team",
       "profile": "https://lichess.org/@/vertel"
@@ -68,14 +68,6 @@
     },
     {
       "rank": 9,
-      "username": "lichinut",
-      "games": 674,
-      "rating": 1767,
-      "source": "Team",
-      "profile": "https://lichess.org/@/lichinut"
-    },
-    {
-      "rank": 10,
       "username": "paris_ditt1",
       "games": 608,
       "rating": 1941,
@@ -83,7 +75,7 @@
       "profile": "https://lichess.org/@/paris_ditt1"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "username": "budak_terengganu",
       "games": 596,
       "rating": 1695,
@@ -91,12 +83,20 @@
       "profile": "https://lichess.org/@/budak_terengganu"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "username": "david13s",
       "games": 587,
       "rating": 1817,
       "source": "Team",
       "profile": "https://lichess.org/@/david13s"
+    },
+    {
+      "rank": 12,
+      "username": "lichinut",
+      "games": 585,
+      "rating": 1767,
+      "source": "Team",
+      "profile": "https://lichess.org/@/lichinut"
     },
     {
       "rank": 13,
@@ -492,19 +492,19 @@
     },
     {
       "rank": 62,
-      "username": "v0pev",
-      "games": 134,
-      "rating": 2112,
-      "source": "Team",
-      "profile": "https://lichess.org/@/v0pev"
-    },
-    {
-      "rank": 63,
       "username": "miha1l2015",
       "games": 128,
       "rating": null,
       "source": "Team",
       "profile": "https://lichess.org/@/miha1l2015"
+    },
+    {
+      "rank": 63,
+      "username": "v0pev",
+      "games": 114,
+      "rating": 2112,
+      "source": "Team",
+      "profile": "https://lichess.org/@/v0pev"
     },
     {
       "rank": 64,

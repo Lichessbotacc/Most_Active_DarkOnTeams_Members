@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:43:46.123009+00:00",
+  "updated_at": "2026-12-18T05:53:47.126333+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -13,7 +13,7 @@
     {
       "rank": 2,
       "username": "kevindebruyme17",
-      "games": 676,
+      "games": 677,
       "rating": 2467,
       "source": "Team",
       "profile": "https://lichess.org/@/kevindebruyme17"
@@ -509,7 +509,7 @@
     {
       "rank": 64,
       "username": "kitsune15",
-      "games": 110,
+      "games": 111,
       "rating": 1255,
       "source": "Team",
       "profile": "https://lichess.org/@/kitsune15"
@@ -708,14 +708,6 @@
     },
     {
       "rank": 89,
-      "username": "speedmatex",
-      "games": 82,
-      "rating": 2219,
-      "source": "Team",
-      "profile": "https://lichess.org/@/speedmatex"
-    },
-    {
-      "rank": 90,
       "username": "amirvafaei2421",
       "games": 81,
       "rating": 2576,
@@ -723,12 +715,20 @@
       "profile": "https://lichess.org/@/amirvafaei2421"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "username": "borntodestroy",
       "games": 81,
       "rating": 2065,
       "source": "Team",
       "profile": "https://lichess.org/@/borntodestroy"
+    },
+    {
+      "rank": 91,
+      "username": "speedmatex",
+      "games": 81,
+      "rating": 2219,
+      "source": "Team",
+      "profile": "https://lichess.org/@/speedmatex"
     },
     {
       "rank": 92,
@@ -796,14 +796,6 @@
     },
     {
       "rank": 100,
-      "username": "simphiwet",
-      "games": 76,
-      "rating": 1866,
-      "source": "Team",
-      "profile": "https://lichess.org/@/simphiwet"
-    },
-    {
-      "rank": 101,
       "username": "uclukalem17",
       "games": 76,
       "rating": 1656,
@@ -811,12 +803,20 @@
       "profile": "https://lichess.org/@/uclukalem17"
     },
     {
-      "rank": 102,
+      "rank": 101,
       "username": "mysterycard121",
       "games": 74,
       "rating": 2381,
       "source": "Team",
       "profile": "https://lichess.org/@/mysterycard121"
+    },
+    {
+      "rank": 102,
+      "username": "simphiwet",
+      "games": 74,
+      "rating": 1866,
+      "source": "Team",
+      "profile": "https://lichess.org/@/simphiwet"
     },
     {
       "rank": 103,
@@ -2892,6 +2892,14 @@
     },
     {
       "rank": 362,
+      "username": "mehrsamzarei",
+      "games": 12,
+      "rating": 647,
+      "source": "Team",
+      "profile": "https://lichess.org/@/mehrsamzarei"
+    },
+    {
+      "rank": 363,
       "username": "mmeli27",
       "games": 12,
       "rating": 2074,
@@ -2899,7 +2907,7 @@
       "profile": "https://lichess.org/@/mmeli27"
     },
     {
-      "rank": 363,
+      "rank": 364,
       "username": "muhd_amirul_rashid",
       "games": 12,
       "rating": 1694,
@@ -2907,7 +2915,7 @@
       "profile": "https://lichess.org/@/muhd_amirul_rashid"
     },
     {
-      "rank": 364,
+      "rank": 365,
       "username": "lrgchess26",
       "games": 12,
       "rating": 2291,
@@ -2915,7 +2923,7 @@
       "profile": "https://lichess.org/@/lrgchess26"
     },
     {
-      "rank": 365,
+      "rank": 366,
       "username": "chesslover81210",
       "games": 11,
       "rating": 1802,
@@ -2923,7 +2931,7 @@
       "profile": "https://lichess.org/@/chesslover81210"
     },
     {
-      "rank": 366,
+      "rank": 367,
       "username": "egor_pyatov2016",
       "games": 11,
       "rating": 1519,
@@ -2931,7 +2939,7 @@
       "profile": "https://lichess.org/@/egor_pyatov2016"
     },
     {
-      "rank": 367,
+      "rank": 368,
       "username": "eight_by_eight_chess",
       "games": 11,
       "rating": 1333,
@@ -2939,7 +2947,7 @@
       "profile": "https://lichess.org/@/eight_by_eight_chess"
     },
     {
-      "rank": 368,
+      "rank": 369,
       "username": "evgenias",
       "games": 11,
       "rating": 1262,
@@ -2947,7 +2955,7 @@
       "profile": "https://lichess.org/@/evgenias"
     },
     {
-      "rank": 369,
+      "rank": 370,
       "username": "h0_sniper_0h",
       "games": 11,
       "rating": 2011,
@@ -2955,7 +2963,7 @@
       "profile": "https://lichess.org/@/h0_sniper_0h"
     },
     {
-      "rank": 370,
+      "rank": 371,
       "username": "kubaantos",
       "games": 11,
       "rating": 1698,
@@ -2963,7 +2971,7 @@
       "profile": "https://lichess.org/@/kubaantos"
     },
     {
-      "rank": 371,
+      "rank": 372,
       "username": "luffyss07",
       "games": 11,
       "rating": 1394,
@@ -2971,7 +2979,7 @@
       "profile": "https://lichess.org/@/luffyss07"
     },
     {
-      "rank": 372,
+      "rank": 373,
       "username": "lxgendaryy",
       "games": 11,
       "rating": 2709,
@@ -2979,20 +2987,12 @@
       "profile": "https://lichess.org/@/lxgendaryy"
     },
     {
-      "rank": 373,
+      "rank": 374,
       "username": "magnusyalmoecarlsen2",
       "games": 11,
       "rating": 1118,
       "source": "Team",
       "profile": "https://lichess.org/@/magnusyalmoecarlsen2"
-    },
-    {
-      "rank": 374,
-      "username": "mehrsamzarei",
-      "games": 11,
-      "rating": 647,
-      "source": "Team",
-      "profile": "https://lichess.org/@/mehrsamzarei"
     },
     {
       "rank": 375,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:07:21.240307+00:00",
+  "updated_at": "2026-12-21T17:17:30.304538+00:00",
   "since_days": 7,
   "top10": [
     {
@@ -92,19 +92,19 @@
     },
     {
       "rank": 12,
+      "username": "leveloptake",
+      "games": 724,
+      "rating": 1341,
+      "source": "Team",
+      "profile": "https://lichess.org/@/leveloptake"
+    },
+    {
+      "rank": 13,
       "username": "rockybettiah",
       "games": 710,
       "rating": 2019,
       "source": "Team",
       "profile": "https://lichess.org/@/rockybettiah"
-    },
-    {
-      "rank": 13,
-      "username": "leveloptake",
-      "games": 698,
-      "rating": 1341,
-      "source": "Team",
-      "profile": "https://lichess.org/@/leveloptake"
     },
     {
       "rank": 14,
@@ -156,6 +156,14 @@
     },
     {
       "rank": 20,
+      "username": "budak_terengganu",
+      "games": 574,
+      "rating": 1695,
+      "source": "Team",
+      "profile": "https://lichess.org/@/budak_terengganu"
+    },
+    {
+      "rank": 21,
       "username": "hukagen",
       "games": 566,
       "rating": 1653,
@@ -163,20 +171,12 @@
       "profile": "https://lichess.org/@/hukagen"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "username": "lichinut",
       "games": 566,
       "rating": 1767,
       "source": "Team",
       "profile": "https://lichess.org/@/lichinut"
-    },
-    {
-      "rank": 22,
-      "username": "budak_terengganu",
-      "games": 557,
-      "rating": 1695,
-      "source": "Team",
-      "profile": "https://lichess.org/@/budak_terengganu"
     },
     {
       "rank": 23,
@@ -964,6 +964,14 @@
     },
     {
       "rank": 121,
+      "username": "checkmateking711",
+      "games": 123,
+      "rating": 1703,
+      "source": "Team",
+      "profile": "https://lichess.org/@/checkmateking711"
+    },
+    {
+      "rank": 122,
       "username": "rafaelpoulet",
       "games": 122,
       "rating": 1757,
@@ -971,7 +979,7 @@
       "profile": "https://lichess.org/@/rafaelpoulet"
     },
     {
-      "rank": 122,
+      "rank": 123,
       "username": "itz_dark",
       "games": 121,
       "rating": 2086,
@@ -979,7 +987,7 @@
       "profile": "https://lichess.org/@/itz_dark"
     },
     {
-      "rank": 123,
+      "rank": 124,
       "username": "baothienle",
       "games": 120,
       "rating": 1922,
@@ -987,7 +995,7 @@
       "profile": "https://lichess.org/@/baothienle"
     },
     {
-      "rank": 124,
+      "rank": 125,
       "username": "horde_champ1",
       "games": 120,
       "rating": 1829,
@@ -995,20 +1003,12 @@
       "profile": "https://lichess.org/@/horde_champ1"
     },
     {
-      "rank": 125,
+      "rank": 126,
       "username": "shravansabarish",
       "games": 120,
       "rating": 1578,
       "source": "Team",
       "profile": "https://lichess.org/@/shravansabarish"
-    },
-    {
-      "rank": 126,
-      "username": "checkmateking711",
-      "games": 118,
-      "rating": 1703,
-      "source": "Team",
-      "profile": "https://lichess.org/@/checkmateking711"
     },
     {
       "rank": 127,
@@ -1116,14 +1116,6 @@
     },
     {
       "rank": 140,
-      "username": "fishmongerhjl",
-      "games": 106,
-      "rating": 1584,
-      "source": "Team",
-      "profile": "https://lichess.org/@/fishmongerhjl"
-    },
-    {
-      "rank": 141,
       "username": "goldroses",
       "games": 106,
       "rating": 1608,
@@ -1131,7 +1123,7 @@
       "profile": "https://lichess.org/@/goldroses"
     },
     {
-      "rank": 142,
+      "rank": 141,
       "username": "zerk_account373",
       "games": 106,
       "rating": 1908,
@@ -1139,7 +1131,7 @@
       "profile": "https://lichess.org/@/zerk_account373"
     },
     {
-      "rank": 143,
+      "rank": 142,
       "username": "giantmaster1670",
       "games": 105,
       "rating": 1510,
@@ -1147,7 +1139,7 @@
       "profile": "https://lichess.org/@/giantmaster1670"
     },
     {
-      "rank": 144,
+      "rank": 143,
       "username": "toprak125",
       "games": 105,
       "rating": 1212,
@@ -1155,7 +1147,7 @@
       "profile": "https://lichess.org/@/toprak125"
     },
     {
-      "rank": 145,
+      "rank": 144,
       "username": "crypticcraze",
       "games": 104,
       "rating": 1387,
@@ -1163,7 +1155,7 @@
       "profile": "https://lichess.org/@/crypticcraze"
     },
     {
-      "rank": 146,
+      "rank": 145,
       "username": "heallan",
       "games": 104,
       "rating": 1560,
@@ -1171,7 +1163,7 @@
       "profile": "https://lichess.org/@/heallan"
     },
     {
-      "rank": 147,
+      "rank": 146,
       "username": "wemmbuzerk",
       "games": 103,
       "rating": 2068,
@@ -1179,12 +1171,20 @@
       "profile": "https://lichess.org/@/wemmbuzerk"
     },
     {
-      "rank": 148,
+      "rank": 147,
       "username": "harshjain635",
       "games": 101,
       "rating": 1421,
       "source": "Team",
       "profile": "https://lichess.org/@/harshjain635"
+    },
+    {
+      "rank": 148,
+      "username": "fishmongerhjl",
+      "games": 100,
+      "rating": 1584,
+      "source": "Team",
+      "profile": "https://lichess.org/@/fishmongerhjl"
     },
     {
       "rank": 149,
